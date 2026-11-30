@@ -8,7 +8,7 @@ ODDZ is a daily comparison game. Each question gives you two choices and 15 seco
 2. Click **Download raw file** above the file contents. Save it with the `.html` extension.
 3. Double-click the downloaded file to open it in a modern browser. Select **Play today’s challenge**.
 
-The file is **545,161 bytes** (under 1 MB). It includes Daily Five, a question bank of 200 comparisons, fonts, artwork, sound effects, and a browser-local leaderboard. It runs without an internet connection, a server, or any other files. Reopen the same file in the same browser profile to resume your progress.
+The file is **545,541 bytes** (under 1 MB). It includes Daily Five, a question bank of 200 comparisons, fonts, artwork, sound effects, and a browser-local leaderboard. It runs without an internet connection, a server, or any other files. Reopen the same file in the same browser profile to resume your progress.
 
 ## Run with a shared leaderboard
 
