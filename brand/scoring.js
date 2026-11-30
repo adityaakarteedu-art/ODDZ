@@ -1,4 +1,6 @@
 const questionDuration = 15000;
+const timeBonusWindow = 5000;
+const timeBonusCutoff = (questionDuration - timeBonusWindow) / 1000;
 const correctAnswerPoints = 100;
 const maxDailyScore = 900;
 
@@ -13,7 +15,9 @@ function scoreRound(deck, picks, seconds = []) {
     timeBonus = 0;
     if (deck[index]?.win === pick && deck[index]) {
       streak++;
-      timeBonus = 4 * (seconds[index] ?? 0);
+      const remainingSeconds = seconds[index];
+      // Remaining time is rounded up, so 11 or more means the first five seconds are still running.
+      if (remainingSeconds > timeBonusCutoff) timeBonus = 4 * remainingSeconds;
       streakBonus = Math.min(streak - 1, 4) * 10;
       earned = correctAnswerPoints + timeBonus + streakBonus;
     } else {
