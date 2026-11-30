@@ -8,7 +8,7 @@ ODDZ is a daily comparison game. Each question gives you two choices and 15 seco
 2. Click **Download raw file** above the file contents. Save it with the `.html` extension.
 3. Double-click the downloaded file to open it in a modern browser. Select **Play today’s challenge**.
 
-The file is **480,716 bytes** (under 1 MB). It includes Daily Five, a question bank of 200 comparisons, fonts, artwork, sound effects, and a browser-local leaderboard. It runs without an internet connection, a server, or any other files. Reopen the same file in the same browser profile to resume your progress.
+The file is **482,914 bytes** (under 1 MB). It includes Daily Five, a question bank of 200 comparisons, fonts, artwork, sound effects, and a browser-local leaderboard. It runs without an internet connection, a server, or any other files. Reopen the same file in the same browser profile to resume your progress.
 
 ## Run with a shared leaderboard
 
@@ -83,5 +83,5 @@ From the root of a complete checkout, run `node scripts/build-offline.cjs`. The 
 | [`server.cjs`](server.cjs) | Dependency-free Node.js server and leaderboard API |
 | [`brand/`](brand/) and root MP3 files | Styles, fonts, branding, and audio cues |
 | [`review.html`](review.html) and [`hero/`](hero/) | Design study and its 3D scene and assets |
-| [`version/`](version/) and [`animbackgroundinspo/`](animbackgroundinspo/) | Earlier prototypes and background experiments |
+| [`animbackgroundinspo/`](animbackgroundinspo/) | Background experiments |
 | [Game design notes](ODDZ-GAME-DESIGN-7e7e99bd.md), [question library](oddz_question_library_sorted.txt), and [reference PDF](ODDZ.pdf) | Design and question authoring material |

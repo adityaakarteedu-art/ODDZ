@@ -11,7 +11,7 @@
     <p id="nameError" role="alert"></p>
   </div>
   <button type="submit">Start daily challenge</button>
-</form></dialog><div id="round" hidden><nav aria-label="Game mode"><button id="daily">Daily five</button><button id="resetDaily" type="button" hidden>Reset Daily Five</button><a id="boardLink" href="index.html#leaderboard">Leaderboard ↗</a><button id="sound" type="button" aria-label="Answer sounds">Sound on</button></nav><section><div class="meta"><span id="tag"></span><span id="count"></span></div><progress id="bar" max="15" value="15" aria-label="Seconds remaining"></progress><h2 id="title" tabindex="-1"></h2><div id="marks"></div><div id="choices"></div><div id="feedback" aria-live="polite"></div><button hidden id="next"></button></section></div></main>
+</form></dialog><div id="round" hidden><nav aria-label="Game mode"><button id="daily">Daily five</button><button id="resetDaily" type="button" hidden>Reset Daily Five</button><a id="boardLink" href="index.html#leaderboard">Leaderboard ↗</a><button id="sound" type="button" aria-label="Answer sounds">Sound on</button></nav><section><div class="meta"><span id="tag"></span><span id="count"></span></div><div class="timer-track"><progress id="bar" max="15" value="15" aria-label="Seconds remaining"></progress><span id="countdown" hidden></span></div><h2 id="title" tabindex="-1"></h2><div id="marks"></div><div id="choices"></div><div id="feedback" aria-live="polite"></div><button hidden id="next"></button></section></div></main>
 <script src="brand/game-feedback.js"></script><script src="brand/scoring.js"></script><script src="brand/questions.js"></script><script src="brand/leaderboard.js"></script><script>
 const $=id=>document.getElementById(id);
 const today=()=>new Date().toLocaleDateString('sv-SE');
@@ -41,6 +41,13 @@ function syncQuestionTimer() {
   function paint() {
     const remaining = Math.max(0, state.deadline - Date.now());
     $('bar').value = remaining / 1000;
+    const seconds = Math.ceil(remaining / 1000);
+    const warning = $('countdown');
+    warning.hidden = seconds < 1 || seconds > 5;
+    if (!warning.hidden) {
+      const label = seconds + (seconds === 1 ? ' second left' : ' seconds left');
+      if (warning.textContent !== label) warning.textContent = label;
+    }
     if (remaining > 0 && !document.hidden) timerFrame = requestAnimationFrame(paint);
   }
 
@@ -70,6 +77,7 @@ function finishQuestion(pick) {
   }
   save();
   render();
+  if (answer === question.win) $('round').classList.add('celebrate');
   $('next').focus();
 }
 
@@ -84,6 +92,8 @@ function render() {
   $('resetDaily').hidden = !localTesting;
   $('choices').replaceChildren();
   $('feedback').textContent = '';
+  $('countdown').hidden = true;
+  $('round').classList.remove('celebrate');
   $('bar').hidden = done;
   $('bar').value = answered ? (state.timeLeft ?? 0) / 1000 : questionDuration / 1000;
   $('count').textContent = done ? 'Finished' : (i + 1) + ' / ' + deck.length;
@@ -129,8 +139,14 @@ function render() {
     const { earned, total, timeBonus } = scoreRound(deck, state.picks, state.seconds);
     const points = document.createElement('p');
     points.className = 'answer-score';
-    const bonus = timeBonus ? ' (+' + timeBonus + ' for time)' : '';
-    points.textContent = '+' + earned + ' pts' + bonus + ' · ' + total + ' pts total';
+    points.textContent = '+' + earned + ' pts';
+    if (timeBonus) {
+      const bonus = document.createElement('span');
+      bonus.className = 'time-bonus';
+      bonus.textContent = '+' + timeBonus + ' for time';
+      points.append(' ', bonus);
+    }
+    points.append(' · ' + total + ' pts total');
     $('feedback').append(message, points);
     $('next').textContent = i + 1 === deck.length ? 'See results' : 'Next comparison →';
     $('next').hidden = false;

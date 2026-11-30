@@ -43,3 +43,46 @@ h2{font:900 clamp(42px,6vw,80px)/1 Boska,serif;letter-spacing:-.048em;margin:32p
 @media(prefers-reduced-motion:no-preference){.answer-hit{animation:lift .36s ease-out}.answer-miss{animation:shake .32s ease-out}@keyframes lift{45%{transform:translateY(-6px);box-shadow:3px 8px var(--ink)}}@keyframes shake{25%,65%{transform:translateX(-4px)}45%,80%{transform:translateX(3px)}}}
 @media(max-width:600px){#choices{grid-template-columns:1fr}.pick{min-height:90px;gap:8px;padding:14px}header span{max-width:14ch;text-align:right}nav{gap:8px;font-size:10px}nav button{padding:9px}h2{margin:24px 0}}
 .answer-score{font-weight:700;font-variant-numeric:tabular-nums}
+
+.timer-track { position: relative; }
+#countdown {
+  position: absolute;
+  right: 0;
+  top: 100%;
+  margin-top: 4px;
+  color: var(--red);
+  font-size: .82rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+.timer-track:has(#countdown:not([hidden])) progress { accent-color: var(--red); }
+.timer-track:has(#countdown:not([hidden])) progress::-webkit-progress-value { background: var(--red); }
+
+.time-bonus {
+  display: inline-block;
+  padding: .1em .6em;
+  border: 1px solid currentColor;
+  border-radius: 2em;
+  color: var(--ink);
+  background: var(--paper);
+  white-space: nowrap;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #countdown:not([hidden]) { animation: countdown-beat 1s ease-out infinite; transform-origin: right center; }
+  .celebrate .win b::after { animation: correct-stamp .48s cubic-bezier(.2,.8,.25,1.18) both; }
+  .celebrate .time-bonus { animation: bonus-rise .55s .12s ease-out backwards; }
+  @keyframes countdown-beat {
+    0% { transform: scale(1.12); }
+    65%, 100% { transform: scale(1); }
+  }
+  @keyframes correct-stamp {
+    from { opacity: 0; transform: translateY(-7px) scale(1.2) rotate(-6deg); }
+    65% { transform: scale(.96) rotate(1deg); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes bonus-rise {
+    from { opacity: 0; transform: translateY(9px) scale(.88); }
+    70% { transform: translateY(-2px) scale(1.04); }
+    to { opacity: 1; transform: none; }
+  }
+}
