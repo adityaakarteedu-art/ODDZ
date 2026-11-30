@@ -2,9 +2,17 @@
 
 ODDZ is a daily comparison game. Each question gives you two choices and 15 seconds to decide which quantity or probability is higher. After you answer, the game reveals the values and shows how many points you earned.
 
-## Install and run locally
+## Play offline with one file
 
-Use a modern browser on Windows, macOS, or Linux. Install Node.js LTS to run the game with its local leaderboard. The server uses built-in Node.js modules, so you can start it without `npm install` or a build step. [Download Node.js](https://nodejs.org/en/download)
+1. Sign in to GitHub with access to this private repository and open [ODDZ-Offline.html](ODDZ-Offline.html).
+2. Click **Download raw file** above the file contents. Save it with the `.html` extension.
+3. Double-click the downloaded file to open it in a modern browser. Select **Play today’s challenge**.
+
+The file is **477,180 bytes** (under 1 MB). It includes Daily Five, all 200 Practice comparisons, fonts, artwork, sound effects, and a browser-local leaderboard. It runs without an internet connection, a server, or any other files. Reopen the same file in the same browser profile to resume your progress.
+
+## Run with a shared leaderboard
+
+Use a modern browser on Windows, macOS, or Linux. Install Node.js LTS to run the game with a leaderboard shared by players using the same server. The server uses built-in Node.js modules, so you can start it without `npm install` or a build step. [Download Node.js](https://nodejs.org/en/download)
 
 1. Sign in to a GitHub account with access to the private repository. Choose **Code → Download ZIP**, then extract the entire archive. [Open the ODDZ repository](https://github.com/adityaakarteedu-art/ODDZ)
 2. Open PowerShell or Terminal in the extracted folder that contains `server.cjs`.
@@ -27,10 +35,6 @@ git clone https://github.com/adityaakarteedu-art/ODDZ.git
 cd ODDZ
 node server.cjs
 ```
-
-### Play by opening a file
-
-After downloading and extracting the project, keep its files and folders together and open `index.html` directly in your browser. Daily Five and Practice work offline without Node.js. This mode displays a browser-local leaderboard.
 
 ## How to play
 
@@ -62,10 +66,15 @@ When you run `server.cjs`, the homepage leaderboard ranks the best Daily Five sc
 - **Node can’t find `server.cjs`.** Open your terminal in the extracted project folder that contains the file.
 - **Port 8080 is already in use.** Run `$env:PORT = '8081'; node server.cjs` in PowerShell, or `PORT=8081 node server.cjs` in a macOS or Linux shell. Then open [http://127.0.0.1:8081](http://127.0.0.1:8081).
 
+## Rebuild the offline edition
+
+From the root of a complete checkout, run `node scripts/build-offline.cjs`. The script embeds the game and its assets into `ODDZ-Offline.html` and enforces a strict limit of 1,000,000 bytes.
+
 ## Project files
 
 | Path | Contents |
 | --- | --- |
+| [`ODDZ-Offline.html`](ODDZ-Offline.html) | Standalone offline game |
 | [`index.html`](index.html) | Homepage, rules, and leaderboard |
 | [`ODDZ-Playable.html`](ODDZ-Playable.html) | Daily Five and Practice screens, timer, and saved progress |
 | [`brand/questions.js`](brand/questions.js) | 200 comparisons and daily question selection |
