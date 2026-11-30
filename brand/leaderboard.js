@@ -15,7 +15,11 @@ const OddzLeaderboard = (() => {
 
   let player = read(profileKey);
   let best = read(bestKey);
-  if (best) best.score = leaderboardPoints(best.score);
+  if (best) {
+    best.score = Array.isArray(best.picks) && best.date
+      ? dailyScore(best.date, best.picks, best.seconds)
+      : leaderboardPoints(best.score);
+  }
 
   function register(name) {
     const bytes = crypto.getRandomValues(new Uint8Array(16));

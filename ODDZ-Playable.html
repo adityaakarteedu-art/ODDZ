@@ -11,7 +11,7 @@
     <p id="nameError" role="alert"></p>
   </div>
   <button type="submit">Start daily challenge</button>
-</form></dialog><div id="round" hidden><nav aria-label="Game mode"><button id="daily">Daily five</button><button id="resetDaily" type="button" hidden>Reset Daily Five</button><a id="boardLink" href="index.html#leaderboard">Leaderboard ↗</a><button id="sound" type="button" aria-label="Answer sounds">Sound on</button></nav><section><div class="meta"><span id="tag"></span><span id="count"></span></div><div class="timer-track"><progress id="bar" max="15" value="15" aria-label="Seconds remaining"></progress><span id="countdown" hidden></span></div><h2 id="title" tabindex="-1"></h2><div id="marks"></div><div id="choices"></div><div id="feedback" aria-live="polite"></div><button hidden id="next"></button></section></div></main>
+</form></dialog><div id="round" hidden><nav aria-label="Game mode"><button id="daily">Daily five</button><button id="resetDaily" type="button" hidden>Reset Daily Five</button><a id="boardLink" href="index.html#leaderboard">Leaderboard ↗</a><button id="sound" type="button" aria-label="Answer sounds">Sound on</button></nav><section><div class="score-header"><span>Score</span> <strong id="scoreValue">0</strong></div><div id="scoreFlights" aria-hidden="true"></div><div class="meta"><span id="tag"></span><span id="count"></span></div><div class="timer-track"><progress id="bar" max="15" value="15" aria-label="Seconds remaining"></progress><span id="countdown" hidden></span></div><h2 id="title" tabindex="-1"></h2><div id="marks"></div><div id="choices"></div><div id="feedback" aria-live="polite"></div><button hidden id="next"></button></section></div></main>
 <script src="brand/game-feedback.js"></script><script src="brand/scoring.js"></script><script src="brand/questions.js"></script><script src="brand/leaderboard.js"></script><script>
 const $=id=>document.getElementById(id);
 const today=()=>new Date().toLocaleDateString('sv-SE');
@@ -76,18 +76,20 @@ function finishQuestion(pick) {
     recordDailyScore();
   }
   save();
-  render();
-  if (answer === question.win) $('round').classList.add('celebrate');
-  $('next').focus();
+  render(answer === question.win);
+  $('next').focus({ preventScroll: true });
 }
 
-function render() {
+function render(reward = false) {
   stopQuestionTimer();
   const i = state.index;
   const question = deck[i];
   const done = !question;
   const pick = state.picks[i];
   const answered = pick !== undefined;
+  const score = scoreRound(deck, state.picks, state.seconds);
+  $('scoreFlights').replaceChildren();
+  $('scoreValue').textContent = score.total;
   $('daily').setAttribute('aria-pressed', 'true');
   $('resetDaily').hidden = !localTesting;
   $('choices').replaceChildren();
@@ -104,8 +106,8 @@ function render() {
   if (done) {
     showScoreMarks(deck, state.picks);
     recordDailyScore();
-    const { total } = scoreRound(deck, state.picks, state.seconds);
-    $('title').textContent = total + ' / ' + maxDailyScore;
+    $('title').textContent = 'Round complete';
+    $('scoreValue').textContent = score.total + ' / ' + maxDailyScore;
     $('feedback').textContent = 'Thanks for playing! Come back tomorrow for a new Daily Five.';
     return;
   }
@@ -136,18 +138,17 @@ function render() {
     const lead = pick === null ? 'Time’s up. The larger one is '
       : pick === question.win ? 'Correct! ' : 'The larger one is ';
     message.textContent = lead + question.answer;
-    const { earned, total, timeBonus } = scoreRound(deck, state.picks, state.seconds);
-    const points = document.createElement('p');
-    points.className = 'answer-score';
-    points.textContent = '+' + earned + ' pts';
-    if (timeBonus) {
-      const bonus = document.createElement('span');
-      bonus.className = 'time-bonus';
-      bonus.textContent = '+' + timeBonus + ' for time';
-      points.append(' ', bonus);
+    if (pick === question.win) {
+      const summary = document.createElement('span');
+      summary.className = 'score-description';
+      summary.textContent = ' ' + score.earned + ' points earned. Total score ' + score.total + '.';
+      message.append(summary);
     }
-    points.append(' · ' + total + ' pts total');
-    $('feedback').append(message, points);
+    $('feedback').append(message);
+    if (reward) {
+      $('round').classList.add('celebrate');
+      flyScoreAwards(score);
+    }
     $('next').textContent = i + 1 === deck.length ? 'See results' : 'Next comparison →';
     $('next').hidden = false;
   } else {

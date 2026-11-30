@@ -8,7 +8,7 @@ ODDZ is a daily comparison game. Each question gives you two choices and 15 seco
 2. Click **Download raw file** above the file contents. Save it with the `.html` extension.
 3. Double-click the downloaded file to open it in a modern browser. Select **Play today’s challenge**.
 
-The file is **482,914 bytes** (under 1 MB). It includes Daily Five, a question bank of 200 comparisons, fonts, artwork, sound effects, and a browser-local leaderboard. It runs without an internet connection, a server, or any other files. Reopen the same file in the same browser profile to resume your progress.
+The file is **545,161 bytes** (under 1 MB). It includes Daily Five, a question bank of 200 comparisons, fonts, artwork, sound effects, and a browser-local leaderboard. It runs without an internet connection, a server, or any other files. Reopen the same file in the same browser profile to resume your progress.
 
 ## Run with a shared leaderboard
 
@@ -48,12 +48,12 @@ The question bank covers unusual facts, food and crops, space, and food systems 
 
 | Event | Points |
 | --- | --- |
-| Correct answer | 120 |
+| Correct answer | 100 |
 | Time bonus for a correct answer | 4 per remaining second, rounded up, up to 60 |
 | Streak bonus | 0, 10, 20, 30, then 40 for each consecutive correct answer |
 | Incorrect answer or timeout | 0 and the streak resets |
 
-Daily Five tops out at **1,000 points**.
+Daily Five tops out at **900 points**.
 
 ### Progress and leaderboard
 
