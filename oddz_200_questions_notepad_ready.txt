@@ -1,0 +1,657 @@
+================================================================================
+ODDZ - THE DAILY COMPARISON GAME QUESTION LIBRARY (200 QUESTIONS)
+================================================================================
+
+--------------------------------------------------------------------------------
+PART 1: ORIGINAL 50 QUESTIONS (ODDZ.pdf, Pages 2-4)
+--------------------------------------------------------------------------------
+
+=== THE WORLD IS WEIRD (#1-10) ===
+
+1. Babies born worldwide in 2025 OR people who died worldwide in 2025?
+   Answer: Births (~132 million vs ~63 million) | Level: Easy
+
+2. Lightning strikes worldwide per day OR earthquakes worldwide per day?
+   Answer: Lightning strikes (~8 million vs ~55) | Level: Medium
+
+3. Global mobile subscriptions in 2025 OR the world's population in 2025?
+   Answer: Mobile subscriptions (~9.17 billion vs ~8.2 billion) | Level: Hard
+
+4. Languages documented in UNESCO's World Atlas OR languages estimated to be in use?
+   Answer: Documented languages (~8,324 vs ~7,000) | Level: Hard
+
+5. Earth's water in oceans OR water locked in glaciers and ice caps?
+   Answer: Oceans (96.54% vs 1.74%) | Level: Easy
+
+6. Water stored in Earth's atmosphere OR water in all its rivers?
+   Answer: Atmosphere (~12,900 vs ~2,120 cubic km) | Level: Hard
+
+7. Global freshwater stored underground OR in ice and glaciers?
+   Answer: Ice and glaciers (~68.7% vs ~30.1%) | Level: Medium
+
+8. Seafloor mapped with modern high-resolution technology OR deep-ocean seafloor directly explored by humans?
+   Answer: Mapped seafloor (~28.7% vs less than 0.001%) | Level: Hard
+
+9. Global road traffic deaths in a year OR earthquakes recorded worldwide in a year?
+   Answer: Road traffic deaths (~1.16 million vs ~20,000) | Level: Medium
+
+10. Children under five worldwide OR annual global births?
+    Answer: Children under five (~654 million vs ~132 million) | Level: Easy
+
+
+=== FOOD & CROPS (#11-25) ===
+
+11. Global sugarcane production OR global maize production (2024)?
+    Answer: Sugarcane (~1,940 vs ~1,218 million tonnes) | Level: Easy
+
+12. Global maize production OR global rice production (2024)?
+    Answer: Maize (~1,218 vs ~820 million tonnes) | Level: Medium
+
+13. Global rice production OR global wheat production (2024)?
+    Answer: Rice (~820 vs ~798 million tonnes) | Level: Hard
+
+14. Global wheat production OR global soybean production (2024)?
+    Answer: Wheat (~798 vs ~398 million tonnes) | Level: Easy
+
+15. Global soybean production OR global potato production (2024)?
+    Answer: Soybeans (~398 vs ~390 million tonnes) | Level: Hard
+
+16. Global potato production OR global cassava production (2024)?
+    Answer: Potatoes (~390 vs ~342 million tonnes) | Level: Medium
+
+17. Global cassava production OR global sugar beet production (2024)?
+    Answer: Cassava (~342 vs ~294 million tonnes) | Level: Medium
+
+18. Global sugar beet production OR global tomato production (2024)?
+    Answer: Sugar beet (~294 vs ~188 million tonnes) | Level: Medium
+
+19. Global tomato production OR global banana production (2024)?
+    Answer: Tomatoes (~188 vs ~139 million tonnes) | Level: Hard
+
+20. Global banana production OR global barley production (2024)?
+    Answer: Barley (~142 vs ~139 million tonnes) | Level: Very hard
+
+21. Global onion production OR global watermelon production (2024)?
+    Answer: Onions (~108 vs ~105 million tonnes) | Level: Very hard
+
+22. Global watermelon production OR global apple production (2024)?
+    Answer: Watermelons (~105 vs ~98 million tonnes) | Level: Hard
+
+23. Global apple production OR global grape production (2024)?
+    Answer: Apples (~98 vs ~76 million tonnes) | Level: Medium
+
+24. Global oil palm fruit production OR global potato production (2024)?
+    Answer: Oil palm fruit (~419 vs ~390 million tonnes) | Level: Hard
+
+25. Global sugarcane production OR global meat production (2024)?
+    Answer: Sugarcane (~1,940 vs ~374 million tonnes) | Level: Easy
+
+
+=== SPACE IS RIDICULOUS (#26-35) ===
+
+26. Sun's volume compared with Earth's volume OR Sun's mass compared with Earth's mass?
+    Answer: Volume ratio (~1,304,000 vs ~332,900) | Level: Hard
+
+27. Sun's surface gravity compared with Earth's OR its escape velocity compared with Earth's?
+    Answer: Escape velocity ratio (~55.2 vs ~28) | Level: Hard
+
+28. Jupiter's diameter OR Saturn's diameter?
+    Answer: Jupiter (~142,984 vs ~116,464 km) | Level: Easy
+
+29. Uranus's diameter OR Neptune's diameter?
+    Answer: Uranus (~25,362 vs ~24,622 km radius per source draft) | Level: Very hard
+
+30. Average Earth-Moon distance OR 30 Earth diameters?
+    Answer: Earth-Moon distance (~384,400 vs ~382,680 km) | Level: Very hard
+
+31. Mars's average distance from the Sun OR Earth's average distance from the Sun?
+    Answer: Mars (~227.9 vs ~150 million km) | Level: Easy
+
+32. Saturn's average distance from the Sun OR Jupiter's average distance from the Sun?
+    Answer: Saturn (~1.4 billion vs ~778 million km) | Level: Medium
+
+33. Neptune's average distance from the Sun OR Uranus's average distance from the Sun?
+    Answer: Neptune (~4.5 vs ~2.9 billion km) | Level: Medium
+
+34. Eris's average distance from the Sun OR Pluto's average distance from the Sun?
+    Answer: Eris (~10 vs ~5.9 billion km) | Level: Hard
+
+35. Sun's diameter OR Jupiter's diameter?
+    Answer: Sun (~1.39 million vs ~143,000 km) | Level: Easy
+
+
+=== FOOD SYSTEMS & AQUATIC LIFE (#36-50) ===
+
+36. Global milk production OR global meat production (2024)?
+    Answer: Milk (~985 vs ~374 million tonnes) | Level: Easy
+
+37. Global meat production OR global egg production (2024)?
+    Answer: Meat (~374 vs ~100 million tonnes) | Level: Medium
+
+38. Cattle milk production OR global egg production (2024)?
+    Answer: Cattle milk (~797 vs ~100 million tonnes) | Level: Easy
+
+39. Global chicken meat production OR pig meat production (2022)?
+    Answer: Chicken meat (~123.63 vs ~122.59 million tonnes) | Level: Very hard
+
+40. Global chicken meat production OR cattle meat production (2022)?
+    Answer: Chicken meat (~123.63 vs ~69.35 million tonnes) | Level: Medium
+
+41. Global aquaculture production OR capture fisheries production (2022)?
+    Answer: Aquaculture (~130.9 vs ~92.3 million tonnes) | Level: Medium
+
+42. Global aquatic animal production OR algae production (2022)?
+    Answer: Aquatic animals (~185.4 vs ~37.8 million tonnes) | Level: Easy
+
+43. Asia's share of global aquatic animal production OR its share of fisheries and aquaculture employment?
+    Answer: Employment share (~85% vs ~70%) | Level: Hard
+
+44. Global apparent aquatic-food consumption per person in 2021 OR in 1961?
+    Answer: 2021 (~20.6 vs ~9.1 kg) | Level: Medium
+
+45. Global cereal production OR global oil-crop production (2024)?
+    Answer: Cereals (~3.1 vs ~1.2 billion tonnes) | Level: Easy
+
+46. Global meat production OR global aquatic animal production (2022)?
+    Answer: Meat (~360.6 vs ~185.4 million tonnes) | Level: Medium
+
+47. Global capture fisheries production OR algae production (2022)?
+    Answer: Capture fisheries (~92.3 vs ~37.8 million tonnes) | Level: Hard
+
+48. Fisheries' share of primary-sector employment OR aquaculture's share (2022)?
+    Answer: Fisheries (~54% vs ~36%) | Level: Medium
+
+49. First-sale value of global fisheries and aquaculture production OR international trade value of aquatic products?
+    Answer: First-sale value (~$472 billion vs ~$195 billion) | Level: Hard
+
+50. Global aquatic animal production in 2022 OR aquatic animals used for food in 2021?
+    Answer: Production (2022) (~185.4 vs ~162.5 million tonnes) | Level: Hard
+
+
+--------------------------------------------------------------------------------
+PART 2: 50 NEW UNIQUE QUESTIONS (#51-100)
+--------------------------------------------------------------------------------
+
+=== THE WORLD IS WEIRD (#51-60) ===
+
+51. The Sahara Desert's area OR Brazil's total area?
+    Answer: Sahara Desert (~9.2 million vs ~8.5 million sq km) | Level: Hard
+
+52. The depth of the Challenger Deep OR the height of Mount Everest?
+    Answer: Challenger Deep (~10,935 vs ~8,849 m) | Level: Easy
+
+53. The length of the Nile River OR the diameter of the Moon?
+    Answer: Nile River (~6,650 vs ~3,474 km) | Level: Medium
+
+54. Typical cruising altitude of a commercial airliner OR the height of Mount Everest?
+    Answer: Cruising altitude (~10,700 vs ~8,849 m) | Level: Medium
+
+55. Estimated number of trees on Earth OR estimated number of stars in the Milky Way?
+    Answer: Trees on Earth (~3 trillion vs ~100-400 billion) | Level: Hard
+
+56. Global population of chickens OR global population of humans?
+    Answer: Chickens (~26-34 billion vs ~8.2 billion) | Level: Easy
+
+57. Nitrogen's share of Earth's atmosphere OR water's share of Earth's surface?
+    Answer: Nitrogen in the atmosphere (~78% vs ~71%) | Level: Hard
+
+58. Volume of water in Lake Baikal OR volume of water in all five Great Lakes combined?
+    Answer: Lake Baikal (~23,600 vs ~22,700 cubic km) | Level: Very hard
+
+59. Number of bones in a newborn baby OR number of bones in an adult human?
+    Answer: Newborn baby (~270-300 vs 206) | Level: Easy
+
+60. Number of islands in Sweden OR number of islands in Indonesia?
+    Answer: Sweden (~267,570 vs ~17,500) | Level: Hard
+
+
+=== FOOD & CROPS (#61-75) ===
+
+61. Global vegetable production OR global fruit production (2024)?
+    Answer: Vegetables (~1.2 billion vs ~954 million tonnes) | Level: Medium
+
+62. Global fruit production OR global roots and tubers production (2024)?
+    Answer: Fruits (~954 vs ~944 million tonnes) | Level: Very hard
+
+63. Global sugar crop production OR global oil crop production (2024)?
+    Answer: Sugar crops (~2.2 vs ~1.2 billion tonnes) | Level: Easy
+
+64. Global barley production OR global sorghum production (2024)?
+    Answer: Barley (~142 vs ~64 million tonnes) | Level: Medium
+
+65. Global pulses production OR global sorghum production (2024)?
+    Answer: Pulses (~97 vs ~64 million tonnes) | Level: Hard
+
+66. Global seed cotton production OR global coconut production (2023)?
+    Answer: Seed cotton (~74 vs ~65 million tonnes) | Level: Hard
+
+67. Global coffee production (2024) OR global tea production (2022)?
+    Answer: Coffee (~11 vs ~6.7 million tonnes) | Level: Hard
+
+68. Global coffee production OR global cocoa bean production (2024)?
+    Answer: Coffee (~11 vs ~5.5 million tonnes) | Level: Medium
+
+69. Global tea production OR global cocoa bean production (2022)?
+    Answer: Tea (~6.7 vs ~5.8 million tonnes) | Level: Very hard
+
+70. The Americas' sugarcane production OR Asia's sugarcane production (2023)?
+    Answer: The Americas (~1.02 billion vs ~876 million tonnes) | Level: Hard
+
+71. Africa's roots and tubers production OR Asia's roots and tubers production (2023)?
+    Answer: Africa (~379 vs ~364 million tonnes) | Level: Very hard
+
+72. Global harvested area for sugarcane OR global harvested area for sugar beet (2024)?
+    Answer: Sugarcane (~85% vs ~15% of ~31 million hectares) | Level: Easy
+
+73. Global cucumber production OR global orange production (2023)?
+    Answer: Cucumbers (~95 vs ~76 million tonnes) | Level: Hard
+
+74. Global cabbage production OR global orange production (2023)?
+    Answer: Oranges (~76 vs ~73 million tonnes) | Level: Very hard
+
+75. Global sweet potato production OR global mango production (2023)?
+    Answer: Sweet potatoes (~93 vs ~61 million tonnes) | Level: Medium
+
+
+=== SPACE IS RIDICULOUS (#76-85) ===
+
+76. Earth's diameter OR Venus's diameter?
+    Answer: Earth (~12,742 vs ~12,104 km) | Level: Hard
+
+77. Mars's diameter OR Mercury's diameter?
+    Answer: Mars (~6,779 vs ~4,879 km) | Level: Medium
+
+78. Jupiter's moon Ganymede's diameter OR the planet Mercury's diameter?
+    Answer: Ganymede (~5,268 vs ~4,879 km) | Level: Very hard
+
+79. Saturn's moon Titan's diameter OR Earth's Moon's diameter?
+    Answer: Titan (~5,150 vs ~3,474 km) | Level: Medium
+
+80. Length of one sidereal day on Venus OR length of one year on Venus?
+    Answer: One day on Venus (~243 vs ~225 Earth days) | Level: Very hard
+
+81. Average surface temperature on Venus OR average surface temperature on Mercury?
+    Answer: Venus (~464 C vs ~167 C) | Level: Medium
+
+82. Confirmed moons orbiting Saturn OR confirmed moons orbiting Jupiter?
+    Answer: Saturn (~274 vs ~95) | Level: Hard
+
+83. Height of Olympus Mons on Mars OR height of Mount Everest on Earth?
+    Answer: Olympus Mons (~21.9 vs ~8.85 km) | Level: Easy
+
+84. Time it takes sunlight to reach Mars OR time it takes sunlight to reach Earth?
+    Answer: Mars (~12.7 vs ~8.3 minutes) | Level: Easy
+
+85. Pluto's diameter OR the east-to-west width of Australia?
+    Answer: Australia (~4,000 vs ~2,377 km) | Level: Hard
+
+
+=== FOOD SYSTEMS & AQUATIC LIFE (#86-100) ===
+
+86. Global pig meat production OR global cattle meat production (2022)?
+    Answer: Pig meat (~122.6 vs ~69.4 million tonnes) | Level: Easy
+
+87. Global marine capture fisheries production OR inland capture fisheries production (2022)?
+    Answer: Marine capture (~79.7 vs ~11.3 million tonnes) | Level: Easy
+
+88. First-sale value of global aquaculture production OR global capture fisheries (2022)?
+    Answer: Aquaculture (~$313 billion vs ~$159 billion) | Level: Hard
+
+89. Europe's share of global aquatic animal production OR Africa's share (2022)?
+    Answer: Europe (~9% vs ~7%) | Level: Hard
+
+90. Africa's share of global fisheries and aquaculture jobs OR Latin America and the Caribbean's share (2022)?
+    Answer: Africa (~10% vs ~4%) | Level: Medium
+
+91. Latin America and the Caribbean's share of aquatic animal production OR Northern America's share (2022)?
+    Answer: Latin America & the Caribbean (~9% vs ~3%) | Level: Medium
+
+92. Share of FAO-monitored marine fish stocks fished sustainably OR unsustainably (2021)?
+    Answer: Sustainably fished (~62.3% vs ~37.7%) | Level: Hard
+
+93. People employed in global fisheries and aquaculture primary production (2022) OR the population of France?
+    Answer: Population of France (~68 million vs ~61.8 million) | Level: Very hard
+
+94. India's raw cattle milk production OR the United States' raw cattle milk production (2023)?
+    Answer: India (~127 vs ~103 million tonnes) | Level: Hard
+
+95. Cattle milk's share of global milk production OR hen eggs' share of global egg production (2024)?
+    Answer: Hen eggs' share (~94% vs ~81%) | Level: Hard
+
+96. Global buffalo milk production OR global goat milk production (2023)?
+    Answer: Buffalo milk (~144 vs ~21 million tonnes) | Level: Medium
+
+97. Global sheep meat production OR global goat meat production (2023)?
+    Answer: Sheep meat (~10.5 vs ~6.5 million tonnes) | Level: Hard
+
+98. Global milk production OR global rice production (2024)?
+    Answer: Milk (~985 vs ~820 million tonnes) | Level: Hard
+
+99. Global egg production OR global pulses production (2024)?
+    Answer: Eggs (~100 vs ~97 million tonnes) | Level: Very hard
+
+100. International trade value of aquatic products (2022) OR global value of world coffee trade (2024)?
+     Answer: Aquatic products trade (~$195 billion vs ~$34 billion) | Level: Easy
+
+PART 3: EXPANSION QUESTIONS (#101-200)
+
+=== THE WORLD IS WEIRD ===
+
+Expansion source, checked 2026-11-30: 2010 U.S. Census. Water shares are water area divided by total area.
+https://www.census.gov/geographies/reference-files/2010/geo/state-area.html
+
+101. Land area of Texas (2010 U.S. census) OR Land area of California (2010 U.S. census)?
+     Answer: Land area of Texas (2010 U.S. census) (261,232 vs 155,779 sq mi) | Level: Medium
+
+102. Land area of Montana (2010 U.S. census) OR Land area of New Mexico (2010 U.S. census)?
+     Answer: Land area of Montana (2010 U.S. census) (145,546 vs 121,298 sq mi) | Level: Hard
+
+103. Land area of New Mexico (2010 U.S. census) OR Land area of Arizona (2010 U.S. census)?
+     Answer: Land area of New Mexico (2010 U.S. census) (121,298 vs 113,594 sq mi) | Level: Very hard
+
+104. Land area of Nevada (2010 U.S. census) OR Land area of Arizona (2010 U.S. census)?
+     Answer: Land area of Arizona (2010 U.S. census) (113,594 vs 109,781 sq mi) | Level: Very hard
+
+105. Land area of Colorado (2010 U.S. census) OR Land area of Nevada (2010 U.S. census)?
+     Answer: Land area of Nevada (2010 U.S. census) (109,781 vs 103,642 sq mi) | Level: Very hard
+
+106. Land area of Oregon (2010 U.S. census) OR Land area of Wyoming (2010 U.S. census)?
+     Answer: Land area of Wyoming (2010 U.S. census) (97,093 vs 95,988 sq mi) | Level: Very hard
+
+107. Land area of Utah (2010 U.S. census) OR Land area of Nebraska (2010 U.S. census)?
+     Answer: Land area of Utah (2010 U.S. census) (82,170 vs 76,824 sq mi) | Level: Very hard
+
+108. Land area of Minnesota (2010 U.S. census) OR Land area of South Dakota (2010 U.S. census)?
+     Answer: Land area of Minnesota (2010 U.S. census) (79,627 vs 75,811 sq mi) | Level: Very hard
+
+109. Land area of Georgia (2010 U.S. census) OR Land area of Washington (2010 U.S. census)?
+     Answer: Land area of Washington (2010 U.S. census) (66,456 vs 57,513 sq mi) | Level: Hard
+
+110. Land area of Michigan (2010 U.S. census) OR Land area of Florida (2010 U.S. census)?
+     Answer: Land area of Michigan (2010 U.S. census) (56,539 vs 53,625 sq mi) | Level: Very hard
+
+111. Land area of Iowa (2010 U.S. census) OR Land area of Wisconsin (2010 U.S. census)?
+     Answer: Land area of Iowa (2010 U.S. census) (55,857 vs 54,158 sq mi) | Level: Very hard
+
+112. Land area of Hawaii (2010 U.S. census) OR Land area of New Jersey (2010 U.S. census)?
+     Answer: Land area of New Jersey (2010 U.S. census) (7,354 vs 6,423 sq mi) | Level: Hard
+
+113. Water area of Michigan (2010 U.S. census) OR Water area of Alaska (2010 U.S. census)?
+     Answer: Water area of Alaska (2010 U.S. census) (94,743 vs 40,175 sq mi) | Level: Medium
+
+114. Water area of California (2010 U.S. census) OR Water area of Florida (2010 U.S. census)?
+     Answer: Water area of Florida (2010 U.S. census) (12,133 vs 7,916 sq mi) | Level: Medium
+
+115. Water area of Texas (2010 U.S. census) OR Water area of Wisconsin (2010 U.S. census)?
+     Answer: Water area of Wisconsin (2010 U.S. census) (11,339 vs 7,365 sq mi) | Level: Medium
+
+116. Water area of Texas (2010 U.S. census) OR Water area of Minnesota (2010 U.S. census)?
+     Answer: Water area of Texas (2010 U.S. census) (7,365 vs 7,309 sq mi) | Level: Very hard
+
+117. Water area of Arizona (2010 U.S. census) OR Water area of Hawaii (2010 U.S. census)?
+     Answer: Water area of Hawaii (2010 U.S. census) (4,509 vs 396 sq mi) | Level: Easy
+
+118. Water area of Colorado (2010 U.S. census) OR Water area of Arizona (2010 U.S. census)?
+     Answer: Water area of Colorado (2010 U.S. census) (452 vs 396 sq mi) | Level: Hard
+
+119. Water area of Washington (2010 U.S. census) OR Water area of North Carolina (2010 U.S. census)?
+     Answer: Water area of North Carolina (2010 U.S. census) (5,201 vs 4,842 sq mi) | Level: Very hard
+
+120. Water area of Utah (2010 U.S. census) OR Water area of Oregon (2010 U.S. census)?
+     Answer: Water area of Utah (2010 U.S. census) (2,727 vs 2,391 sq mi) | Level: Hard
+
+121. Water area of Georgia (2010 U.S. census) OR Water area of Illinois (2010 U.S. census)?
+     Answer: Water area of Illinois (2010 U.S. census) (2,395 vs 1,912 sq mi) | Level: Hard
+
+122. Water area of Connecticut (2010 U.S. census) OR Water area of Rhode Island (2010 U.S. census)?
+     Answer: Water area of Connecticut (2010 U.S. census) (701 vs 511 sq mi) | Level: Hard
+
+123. Water area of Delaware (2010 U.S. census) OR Water area of Colorado (2010 U.S. census)?
+     Answer: Water area of Delaware (2010 U.S. census) (540 vs 452 sq mi) | Level: Hard
+
+124. Share of total area covered by water in Florida (2010 U.S. census) OR Share of total area covered by water in Hawaii (2010 U.S. census)?
+     Answer: Share of total area covered by water in Hawaii (2010 U.S. census) (41.25 vs 18.45 %) | Level: Medium
+
+125. Share of total area covered by water in Texas (2010 U.S. census) OR Share of total area covered by water in California (2010 U.S. census)?
+     Answer: Share of total area covered by water in California (2010 U.S. census) (4.84 vs 2.74 %) | Level: Medium
+
+=== FOOD & CROPS ===
+
+Expansion source, checked 2026-11-30: FDA raw fruit values normalized from rounded edible serving figures.
+https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/raw-fruits-poster-text-version-accessible-version
+
+126. Calories in 100 g of raw apple OR Calories in 100 g of raw banana?
+     Answer: Calories in 100 g of raw banana (~87.3 vs ~53.72 kcal) | Level: Medium
+
+127. Calories in 100 g of raw avocado OR Calories in 100 g of raw grapes?
+     Answer: Calories in 100 g of raw avocado (~166.67 vs ~71.43 kcal) | Level: Medium
+
+128. Calories in 100 g of raw pear OR Calories in 100 g of raw orange?
+     Answer: Calories in 100 g of raw pear (~60.24 vs ~51.95 kcal) | Level: Hard
+
+129. Calories in 100 g of raw watermelon OR Calories in 100 g of raw strawberries?
+     Answer: Calories in 100 g of raw strawberries (~34.01 vs ~28.57 kcal) | Level: Hard
+
+130. Calories in 100 g of raw peach OR Calories in 100 g of raw pineapple?
+     Answer: Calories in 100 g of raw pineapple (~44.64 vs ~40.82 kcal) | Level: Hard
+
+131. Calories in 100 g of raw plums OR Calories in 100 g of raw nectarine?
+     Answer: Calories in 100 g of raw plums (~46.36 vs ~42.86 kcal) | Level: Very hard
+
+132. Calories in 100 g of raw grapefruit OR Calories in 100 g of raw kiwifruit?
+     Answer: Calories in 100 g of raw kiwifruit (~60.81 vs ~38.96 kcal) | Level: Medium
+
+133. Calories in 100 g of raw cantaloupe OR Calories in 100 g of raw apple?
+     Answer: Calories in 100 g of raw apple (~53.72 vs ~37.31 kcal) | Level: Medium
+
+134. Potassium in 100 g of raw banana OR Potassium in 100 g of raw avocado?
+     Answer: Potassium in 100 g of raw avocado (~466.67 vs ~357.14 mg) | Level: Hard
+
+135. Potassium in 100 g of raw pear OR Potassium in 100 g of raw orange?
+     Answer: Potassium in 100 g of raw orange (~162.34 vs ~114.46 mg) | Level: Hard
+
+136. Potassium in 100 g of raw grapes OR Potassium in 100 g of raw apple?
+     Answer: Potassium in 100 g of raw grapes (~190.48 vs ~107.44 mg) | Level: Medium
+
+137. Potassium in 100 g of raw watermelon OR Potassium in 100 g of raw nectarine?
+     Answer: Potassium in 100 g of raw nectarine (~178.57 vs ~96.43 mg) | Level: Medium
+
+138. Potassium in 100 g of raw pineapple OR Potassium in 100 g of raw peach?
+     Answer: Potassium in 100 g of raw peach (~156.46 vs ~107.14 mg) | Level: Medium
+
+139. Potassium in 100 g of raw sweet cherries OR Potassium in 100 g of raw kiwifruit?
+     Answer: Potassium in 100 g of raw kiwifruit (~304.05 vs ~250 mg) | Level: Hard
+
+140. Potassium in 100 g of raw cantaloupe OR Potassium in 100 g of raw strawberries?
+     Answer: Potassium in 100 g of raw cantaloupe (~179.1 vs ~115.65 mg) | Level: Medium
+
+141. Potassium in 100 g of raw orange OR Potassium in 100 g of raw banana?
+     Answer: Potassium in 100 g of raw banana (~357.14 vs ~162.34 mg) | Level: Medium
+
+142. Fiber in 100 g of raw apple OR Fiber in 100 g of raw pear?
+     Answer: Fiber in 100 g of raw pear (~3.61 vs ~2.07 g) | Level: Medium
+
+143. Fiber in 100 g of raw banana OR Fiber in 100 g of raw grapes?
+     Answer: Fiber in 100 g of raw banana (~2.38 vs ~0.79 g) | Level: Easy
+
+144. Fiber in 100 g of raw orange OR Fiber in 100 g of raw kiwifruit?
+     Answer: Fiber in 100 g of raw kiwifruit (~2.7 vs ~1.95 g) | Level: Hard
+
+145. Fiber in 100 g of raw watermelon OR Fiber in 100 g of raw avocado?
+     Answer: Fiber in 100 g of raw avocado (~3.33 vs ~0.36 g) | Level: Easy
+
+146. Fiber in 100 g of raw pineapple OR Fiber in 100 g of raw orange?
+     Answer: Fiber in 100 g of raw orange (~1.95 vs ~0.89 g) | Level: Medium
+
+147. Total carbohydrate in 100 g of raw apple OR Total carbohydrate in 100 g of raw banana?
+     Answer: Total carbohydrate in 100 g of raw banana (~23.81 vs ~14.05 g) | Level: Medium
+
+148. Total carbohydrate in 100 g of raw grapes OR Total carbohydrate in 100 g of raw orange?
+     Answer: Total carbohydrate in 100 g of raw grapes (~18.25 vs ~12.34 g) | Level: Medium
+
+149. Total carbohydrate in 100 g of raw watermelon OR Total carbohydrate in 100 g of raw pear?
+     Answer: Total carbohydrate in 100 g of raw pear (~15.66 vs ~7.5 g) | Level: Medium
+
+150. Total carbohydrate in 100 g of raw kiwifruit OR Total carbohydrate in 100 g of raw peach?
+     Answer: Total carbohydrate in 100 g of raw kiwifruit (~13.51 vs ~10.2 g) | Level: Hard
+
+=== SPACE IS RIDICULOUS ===
+
+Expansion source, checked 2026-11-30: NASA Planetary Fact Sheet. Giant-planet gravity is measured at the 1-bar level.
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/
+
+151. Average density of Mercury OR Average density of Venus?
+     Answer: Average density of Mercury (5,429 vs 5,243 kg/m³) | Level: Very hard
+
+152. Average density of Mars OR Average density of the Moon?
+     Answer: Average density of Mars (3,934 vs 3,340 kg/m³) | Level: Hard
+
+153. Average density of Jupiter OR Average density of Saturn?
+     Answer: Average density of Jupiter (1,326 vs 687 kg/m³) | Level: Medium
+
+154. Average density of Uranus OR Average density of Jupiter?
+     Answer: Average density of Jupiter (1,326 vs 1,270 kg/m³) | Level: Very hard
+
+155. Average density of Neptune OR Average density of Pluto?
+     Answer: Average density of Pluto (1,850 vs 1,638 kg/m³) | Level: Hard
+
+156. Average density of Earth OR Average density of Mars?
+     Answer: Average density of Earth (5,514 vs 3,934 kg/m³) | Level: Hard
+
+157. Surface or cloud-level gravity on Venus OR Surface or cloud-level gravity on Earth?
+     Answer: Surface or cloud-level gravity on Earth (9.8 vs 8.9 m/s²) | Level: Hard
+
+158. Surface or cloud-level gravity on Jupiter OR Surface or cloud-level gravity on Saturn?
+     Answer: Surface or cloud-level gravity on Jupiter (23.1 vs 9 m/s²) | Level: Medium
+
+159. Surface or cloud-level gravity on Neptune OR Surface or cloud-level gravity on Earth?
+     Answer: Surface or cloud-level gravity on Neptune (11 vs 9.8 m/s²) | Level: Hard
+
+160. Surface or cloud-level gravity on Uranus OR Surface or cloud-level gravity on Saturn?
+     Answer: Surface or cloud-level gravity on Saturn (9 vs 8.7 m/s²) | Level: Very hard
+
+161. Surface or cloud-level gravity on Pluto OR Surface or cloud-level gravity on the Moon?
+     Answer: Surface or cloud-level gravity on the Moon (1.6 vs 0.6 m/s²) | Level: Easy
+
+162. Escape velocity from Mercury OR Escape velocity from Mars?
+     Answer: Escape velocity from Mars (5 vs 4.3 km/s) | Level: Hard
+
+163. Escape velocity from Earth OR Escape velocity from Venus?
+     Answer: Escape velocity from Earth (11.2 vs 10.4 km/s) | Level: Very hard
+
+164. Escape velocity from Neptune OR Escape velocity from Uranus?
+     Answer: Escape velocity from Neptune (23.5 vs 21.3 km/s) | Level: Hard
+
+165. Escape velocity from Saturn OR Escape velocity from Jupiter?
+     Answer: Escape velocity from Jupiter (59.5 vs 35.5 km/s) | Level: Medium
+
+166. Axial tilt of Earth OR Axial tilt of Mars?
+     Answer: Axial tilt of Mars (25.2 vs 23.4 degrees) | Level: Very hard
+
+167. Axial tilt of Saturn OR Axial tilt of Jupiter?
+     Answer: Axial tilt of Saturn (26.7 vs 3.1 degrees) | Level: Easy
+
+168. Axial tilt of Neptune OR Axial tilt of Uranus?
+     Answer: Axial tilt of Uranus (97.8 vs 28.3 degrees) | Level: Easy
+
+169. Axial tilt of Mercury OR Axial tilt of Jupiter?
+     Answer: Axial tilt of Jupiter (3.1 vs 0.03 degrees) | Level: Easy
+
+170. Average speed around the Sun of Earth OR Average speed around the Sun of Mercury?
+     Answer: Average speed around the Sun of Mercury (47.4 vs 29.8 km/s) | Level: Medium
+
+171. Average speed around the Sun of Jupiter OR Average speed around the Sun of Mars?
+     Answer: Average speed around the Sun of Mars (24.1 vs 13.1 km/s) | Level: Medium
+
+172. Average speed around the Sun of Saturn OR Average speed around the Sun of Neptune?
+     Answer: Average speed around the Sun of Saturn (9.7 vs 5.4 km/s) | Level: Medium
+
+173. Time from one solar noon to the next on Mercury OR Time from one solar noon to the next on Venus?
+     Answer: Time from one solar noon to the next on Mercury (4,222.6 vs 2,802 hours) | Level: Medium
+
+174. Time from one solar noon to the next on Mars OR Time from one solar noon to the next on Earth?
+     Answer: Time from one solar noon to the next on Mars (24.7 vs 24 hours) | Level: Very hard
+
+175. Time from one solar noon to the next on Jupiter OR Time from one solar noon to the next on Neptune?
+     Answer: Time from one solar noon to the next on Neptune (16.1 vs 9.9 hours) | Level: Medium
+
+=== FOOD SYSTEMS & AQUATIC LIFE ===
+
+Expansion source, checked 2026-11-30: FDA data for 84 g portions without added ingredients. Atlantic salmon uses the FDA grouping with coho, sockeye and Chinook.
+https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-cooked-seafood-purchased-raw
+
+176. Calories in 84 g of plain cooked Atlantic salmon OR Calories in 84 g of plain cooked cod?
+     Answer: Calories in 84 g of plain cooked Atlantic salmon (200 vs 90 kcal) | Level: Medium
+
+177. Calories in 84 g of plain cooked shrimp OR Calories in 84 g of plain cooked rainbow trout?
+     Answer: Calories in 84 g of plain cooked rainbow trout (140 vs 100 kcal) | Level: Hard
+
+178. Calories in 84 g of plain cooked lobster OR Calories in 84 g of plain cooked tuna?
+     Answer: Calories in 84 g of plain cooked tuna (130 vs 80 kcal) | Level: Medium
+
+179. Calories in 84 g of plain cooked blue crab OR Calories in 84 g of plain cooked halibut?
+     Answer: Calories in 84 g of plain cooked halibut (120 vs 100 kcal) | Level: Hard
+
+180. Calories in 84 g of plain cooked catfish OR Calories in 84 g of plain cooked cod?
+     Answer: Calories in 84 g of plain cooked catfish (130 vs 90 kcal) | Level: Medium
+
+181. Calories in 84 g of plain cooked scallops OR Calories in 84 g of plain cooked shrimp?
+     Answer: Calories in 84 g of plain cooked scallops (140 vs 100 kcal) | Level: Hard
+
+182. Protein in 84 g of plain cooked oysters OR Protein in 84 g of plain cooked scallops?
+     Answer: Protein in 84 g of plain cooked scallops (27 vs 10 g) | Level: Easy
+
+183. Protein in 84 g of plain cooked tuna OR Protein in 84 g of plain cooked swordfish?
+     Answer: Protein in 84 g of plain cooked tuna (26 vs 16 g) | Level: Medium
+
+184. Protein in 84 g of plain cooked lobster OR Protein in 84 g of plain cooked halibut?
+     Answer: Protein in 84 g of plain cooked halibut (23 vs 17 g) | Level: Hard
+
+185. Protein in 84 g of plain cooked pollock OR Protein in 84 g of plain cooked orange roughy?
+     Answer: Protein in 84 g of plain cooked pollock (20 vs 16 g) | Level: Hard
+
+186. Protein in 84 g of plain cooked shrimp OR Protein in 84 g of plain cooked Atlantic salmon?
+     Answer: Protein in 84 g of plain cooked Atlantic salmon (24 vs 21 g) | Level: Hard
+
+187. Protein in 84 g of plain cooked catfish OR Protein in 84 g of plain cooked tilapia?
+     Answer: Protein in 84 g of plain cooked tilapia (22 vs 17 g) | Level: Hard
+
+188. Potassium in 84 g of plain cooked shrimp OR Potassium in 84 g of plain cooked clams?
+     Answer: Potassium in 84 g of plain cooked clams (470 vs 220 mg) | Level: Medium
+
+189. Potassium in 84 g of plain cooked cod OR Potassium in 84 g of plain cooked catfish?
+     Answer: Potassium in 84 g of plain cooked cod (460 vs 230 mg) | Level: Medium
+
+190. Potassium in 84 g of plain cooked Atlantic salmon OR Potassium in 84 g of plain cooked halibut?
+     Answer: Potassium in 84 g of plain cooked halibut (500 vs 430 mg) | Level: Hard
+
+191. Potassium in 84 g of plain cooked blue crab OR Potassium in 84 g of plain cooked tuna?
+     Answer: Potassium in 84 g of plain cooked tuna (480 vs 300 mg) | Level: Medium
+
+192. Potassium in 84 g of plain cooked lobster OR Potassium in 84 g of plain cooked tilapia?
+     Answer: Potassium in 84 g of plain cooked tilapia (360 vs 300 mg) | Level: Hard
+
+193. Potassium in 84 g of plain cooked rainbow trout OR Potassium in 84 g of plain cooked rockfish?
+     Answer: Potassium in 84 g of plain cooked rockfish (440 vs 370 mg) | Level: Hard
+
+194. Sodium in 84 g of plain cooked cod OR Sodium in 84 g of plain cooked blue crab?
+     Answer: Sodium in 84 g of plain cooked blue crab (330 vs 65 mg) | Level: Easy
+
+195. Sodium in 84 g of plain cooked pollock OR Sodium in 84 g of plain cooked halibut?
+     Answer: Sodium in 84 g of plain cooked pollock (110 vs 60 mg) | Level: Medium
+
+196. Sodium in 84 g of plain cooked shrimp OR Sodium in 84 g of plain cooked tilapia?
+     Answer: Sodium in 84 g of plain cooked shrimp (240 vs 30 mg) | Level: Easy
+
+197. Sodium in 84 g of plain cooked scallops OR Sodium in 84 g of plain cooked catfish?
+     Answer: Sodium in 84 g of plain cooked scallops (310 vs 40 mg) | Level: Easy
+
+198. Sodium in 84 g of plain cooked rainbow trout OR Sodium in 84 g of plain cooked orange roughy?
+     Answer: Sodium in 84 g of plain cooked orange roughy (70 vs 35 mg) | Level: Medium
+
+199. Total fat in 84 g of plain cooked Atlantic salmon OR Total fat in 84 g of plain cooked pollock?
+     Answer: Total fat in 84 g of plain cooked Atlantic salmon (10 vs 1 g) | Level: Easy
+
+200. Total fat in 84 g of plain cooked shrimp OR Total fat in 84 g of plain cooked swordfish?
+     Answer: Total fat in 84 g of plain cooked swordfish (6 vs 1.5 g) | Level: Easy
+

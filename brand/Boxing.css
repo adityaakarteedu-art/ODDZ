@@ -1,0 +1,8 @@
+/* Boxing — via fontshare */
+@font-face {
+  font-family: 'Boxing';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('./fonts/boxing-400-normal-2d0fe43b.woff2') format('woff2');
+}

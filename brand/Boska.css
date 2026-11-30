@@ -1,0 +1,8 @@
+/* Boska — via fontshare */
+@font-face {
+  font-family: 'Boska';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url('./fonts/boska-900-normal-2c15340d.woff2') format('woff2');
+}

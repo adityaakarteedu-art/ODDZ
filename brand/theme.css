@@ -1,0 +1,56 @@
+:root[data-theme="midnight"] {
+  color-scheme: dark;
+  --paper: #111b2b;
+  --ink: #f7f1e7;
+  --red: #f05b82;
+  --pink: #56364f;
+  --blue: #426c91;
+  --line: rgba(247,241,231,.68);
+  --muted: #c5bdba;
+  --glow: rgba(240,91,130,.17);
+  --midnight-panel: color-mix(in srgb, var(--paper) 91%, var(--blue));
+  --midnight-edge: color-mix(in srgb, var(--ink) 42%, var(--paper));
+}
+.theme-toggle {
+  color: inherit;
+  background: var(--paper);
+  border: 1px solid currentColor;
+  border-radius: 99px;
+  padding: .45em .8em;
+  font: 650 .8rem system-ui, sans-serif;
+  cursor: pointer;
+}
+:root[data-theme="midnight"] .theme-toggle { border-color: var(--red); color: var(--paper); background: var(--ink); }
+:root[data-theme="midnight"] :is(.face, .medal, .board-frame, #round section, #playerDialog, .skip, #playerName) {
+  background-color: var(--midnight-panel);
+}
+:root[data-theme="midnight"] :is(.playing-card, #round section, #playerDialog, .pick) {
+  border-color: var(--midnight-edge);
+
+}
+:root[data-theme="midnight"] .playing-card { box-shadow: 3px 5px 0 #0b121e; }
+:root[data-theme="midnight"] .pick { box-shadow: 3px 3px #0b121e; }
+:root[data-theme="midnight"] :is(#round section, #playerDialog) {
+  border-top-color: var(--red);
+  box-shadow: 5px 5px #0b121e;
+}
+:root[data-theme="midnight"] .playing-card.blue {
+  box-shadow: 3px 5px 0 #0b121e, 0 0 34px color-mix(in srgb, var(--blue) 48%, transparent);
+}
+:root[data-theme="midnight"] .playing-card.red {
+  background-color: var(--red);
+  box-shadow: 3px 5px 0 #0b121e, 0 0 36px color-mix(in srgb, var(--red) 33%, transparent);
+}
+:root[data-theme="midnight"] .playing-card:is(.blue, .red) .inset {
+  border-color: color-mix(in srgb, var(--paper) 55%, transparent);
+}
+:root[data-theme="midnight"] .blue .inset b { color: var(--ink); }
+:root[data-theme="midnight"] :is(.pick:first-child, #marks .hit, .rankings tbody tr:nth-child(2)) { background: var(--blue); }
+:root[data-theme="midnight"] :is(.pick:nth-child(2), #marks .miss, .rankings tbody tr:nth-child(1)) { background: var(--pink); }
+:root[data-theme="midnight"] .pick b { color: var(--ink); }
+:root[data-theme="midnight"] :is(#next, #enterRound, form button, #daily[aria-pressed="true"]) { color: var(--paper); }
+:root[data-theme="midnight"] progress { background: var(--midnight-edge); accent-color: var(--red); }
+:root[data-theme="midnight"] progress::-webkit-progress-bar { background: var(--midnight-edge); }
+:root[data-theme="midnight"] progress::-webkit-progress-value { background: var(--red); }
+:root[data-theme="midnight"] :focus-visible { outline-color: var(--red); }
+

@@ -1,0 +1,1347 @@
+{
+ "start": "2026-11-30T10:32:02.527Z",
+ "round": 3,
+ "idle": 0,
+ "errors": 0,
+ "status": "open",
+ "history": [
+  {
+   "at": "2026-11-30T10:36:13.469Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 38,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-30T10:38:11.564Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 35,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-30T10:40:03.782Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 35,
+   "round": 3,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "index.html",
+  "url": null,
+  "root": null,
+  "kind": "gaming",
+  "category": "daily comparison game",
+  "primary": "Play today’s challenge",
+  "rounds": 3,
+  "start": "2026-11-30T10:32:02.527Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "roundKey": "ddb5a06f0c81ea7a:da39a3ee",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "ddb5a06f0c81ea7a",
+ "page": "index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "spill",
+    "where": "div.art > div.deck > div.card.face > div.inset \"? ? ?\"",
+    "msg": "runs 95px past the right edge of the panel it sits on (div.composition > div.art > div.deck > div.card.blue)",
+    "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "spill"
+    ],
+    "wheres": [
+     "div.art > div.deck > div.card.face > div.inset \"? ? ?\""
+    ]
+   },
+   {
+    "check": "spill",
+    "where": "div.deck > div.card.face > div.inset > div.medal \"?\"",
+    "msg": "runs 85px past the right edge of the panel it sits on (div.art > div.deck > div.card.blue > div.inset)",
+    "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "spill"
+    ],
+    "wheres": [
+     "div.deck > div.card.face > div.inset > div.medal \"?\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#rules \"How to play\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#rules \"How to play\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#type \"Type artboard\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#type \"Type artboard\""
+    ]
+   },
+   {
+    "check": "card-visual",
+    "where": "section#type > div.specimens \"Chubbo ODDZ What are the Oddz? Rounded s\"",
+    "msg": "3 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+    "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "card-visual"
+    ],
+    "wheres": [
+     "section#type > div.specimens \"Chubbo ODDZ What are the Oddz? Rounded s\""
+    ]
+   },
+   {
+    "check": "button-styles",
+    "where": "(the page)",
+    "msg": "3 button styles on the page: pill, outline #191917 x1 (\"Play now ↗\"); pill, fill #191917 x2 (\"Play today’s challenge ↗\"); pill, fill #faf8f1, outline #191917 x3 (\"Preview Chubbo ↗\")",
+    "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "button-styles"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "copy-headline",
+    "where": "h1#title \"What are the Oddz?\"",
+    "msg": "\"What are the Oddz?\" does not name what is sold (daily comparison game, daily, comparison, game, from flags)",
+    "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headline"
+    ],
+    "wheres": [
+     "h1#title \"What are the Oddz?\""
+    ]
+   },
+   {
+    "check": "copy-headings",
+    "where": "section#rules > h2 \"How to play\"",
+    "msg": "\"How to play\" names no product, part, place or section (4 headings like it; at most one brand line per page) (and 3 more like it: \"Make your pick\", \"See the numbers\", \"Type artboard\")",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headings"
+    ],
+    "wheres": [
+     "section#rules > h2 \"How to play\""
+    ]
+   },
+   {
+    "check": "tilt",
+    "where": "div.composition > div.art > div.deck > div.card.blue \"A ♠ A\"",
+    "msg": "rotated -22.0° (and 1 more like it: \"? ? ?\")",
+    "fix": "set it straight",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "tilt"
+    ],
+    "wheres": [
+     "div.composition > div.art > div.deck > div.card.blue \"A ♠ A\""
+    ]
+   },
+   {
+    "check": "tilt",
+    "where": "div.composition > div.art > div.deck > div.card.red \"B ♥ B\"",
+    "msg": "rotated 22.0°",
+    "fix": "set it straight",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "tilt"
+    ],
+    "wheres": [
+     "div.composition > div.art > div.deck > div.card.red \"B ♥ B\""
+    ]
+   },
+   {
+    "check": "run-on",
+    "where": "h1#title \"What arethe Oddz?\"",
+    "msg": "\"the | Oddz?\": the heading runs its first sentence into the grey second one with no stop",
+    "fix": "end the heading's first sentence with a full stop before its grey second one (\"Rooms and prices. Breakfast included.\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "run-on"
+    ],
+    "wheres": [
+     "h1#title \"What arethe Oddz?\""
+    ]
+   },
+   {
+    "check": "hero-enter",
+    "where": "main#main > section.hero",
+    "msg": "the hero does not enter on load: no data-enter on the hero and no head line setting html.m-enter (motion.md, The hero's entrance)",
+    "fix": "put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-enter"
+    ],
+    "wheres": [
+     "main#main > section.hero"
+    ]
+   },
+   {
+    "check": "moment-none",
+    "where": "(the page)",
+    "msg": "a gaming page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+    "fix": "deal one (moments.mjs pick --page gaming) and mount it in its own section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "moment-none"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "hero-screen",
+    "where": "main#main > section.hero > div.folio > span:nth-of-type(1) \"DAILY FIVE\"",
+    "msg": "\"DAILY FIVE\" ends at 882px, below the hero's content line at 876px (the 900px screen less 24px) (SR-1)",
+    "fix": "keep the hero's content between the nav and 24px above the fold (and the action bar): shorten the picture or the text; a docked strip 96px at most",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-screen"
+    ],
+    "wheres": [
+     "main#main > section.hero > div.folio > span:nth-of-type(1) \"DAILY FIVE\""
+    ]
+   },
+   {
+    "check": "hero-screen",
+    "where": "main#main > section.hero > div.folio > span:nth-of-type(2) \"5 QUESTIONS 2 CHOICES\"",
+    "msg": "\"5 QUESTIONS 2 CHOICES\" ends at 882px, below the hero's content line at 876px (the 900px screen less 24px) (SR-1)",
+    "fix": "keep the hero's content between the nav and 24px above the fold (and the action bar): shorten the picture or the text; a docked strip 96px at most",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-screen"
+    ],
+    "wheres": [
+     "main#main > section.hero > div.folio > span:nth-of-type(2) \"5 QUESTIONS 2 CHOICES\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "div.sheet.wrap > footer \"✦ ODDZBack to top ↑\"",
+    "msg": "the section is 104px tall (0.1 screens), 796px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "div.sheet.wrap > footer \"✦ ODDZBack to top ↑\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#rules \"THE RULES♠ ♥ ♦ ♣How to play♦Compare the \"",
+    "msg": "the section is 719px tall (0.8 screens), 181px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height",
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "section#rules \"THE RULES♠ ♥ ♦ ♣How to play♦Compare the \"",
+     "#rules section \"THE RULES♠ ♥ ♦ ♣How to play♦Comp\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#type \"ODDZ DESIGN STUDIO● ● ●Type artboardSame\"",
+    "msg": "the section is 854px tall (0.9 screens), 46px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height",
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "section#type \"ODDZ DESIGN STUDIO● ● ●Type artboardSame\"",
+     "#type section \"ODDZ DESIGN STUDIO● ● ●Type artb\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "main#main > section.hero \"THE DAILY COMPARISON GAMEWhat arethe Odd\"",
+    "msg": "the section starts at 84px, 84px below the screen grid (0 x 900px): sections start on whole screens (SR-2)",
+    "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "main#main > section.hero \"THE DAILY COMPARISON GAMEWhat arethe Odd\""
+    ]
+   },
+   {
+    "check": "section-air",
+    "where": "section#rules > div.sectiontop \"THE RULES♠ ♥ ♦ ♣\"",
+    "msg": "a bottom border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+    "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-air"
+    ],
+    "wheres": [
+     "section#rules > div.sectiontop \"THE RULES♠ ♥ ♦ ♣\""
+    ]
+   },
+   {
+    "check": "section-air",
+    "where": "section#type > div.sectiontop \"ODDZ DESIGN STUDIO● ● ●\"",
+    "msg": "a bottom border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+    "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-air"
+    ],
+    "wheres": [
+     "section#type > div.sectiontop \"ODDZ DESIGN STUDIO● ● ●\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "section#type \"ODDZ DESIGN STUDIO● ● ●Type artboardSame\"",
+    "msg": "the screen at scroll 900px (stride 1) shows 181px of section 3 and the content of 2 sections, over 24px each beside section 2: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "section#type \"ODDZ DESIGN STUDIO● ● ●Type artboardSame\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "div.sheet.wrap > footer \"✦ ODDZBack to top ↑\"",
+    "msg": "the screen at scroll 1677px (the top of section 4) shows 104px of section 4 and the content of 2 sections, over 24px each beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "div.sheet.wrap > footer \"✦ ODDZBack to top ↑\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "section#rules \"THE RULES♠ ♥ ♦ ♣How to play♦Compare the \"",
+    "msg": "the screen at scroll 84px (the top of section 1) shows 84px of section 2 beside section 1: a screen shows one section (another may peek 8px, 24px WARN) (and 1 more like it: scroll 1619px) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section",
+     "neighbour"
+    ],
+    "wheres": [
+     "section#rules \"THE RULES♠ ♥ ♦ ♣How to play♦Compare the \"",
+     "#rules section \"THE RULES♠ ♥ ♦ ♣How to play♦Comp\""
+    ]
+   },
+   {
+    "check": "one-heading",
+    "where": "section#type > h2 \"Type artboard\"",
+    "msg": "headings of two sections show whole on one screen at 2 of 34 scroll positions (5.9%; at scroll 1000, 1050px), here with \"How to play\": at most 3% on a desktop (SR-5)",
+    "fix": "make the sections one screen tall so their headings sit a screen apart and two never share one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-heading"
+    ],
+    "wheres": [
+     "section#type > h2 \"Type artboard\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "a.skip \"Skip to content\"",
+    "msg": "a <a> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "a.skip \"Skip to content\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div.sheet.wrap \"✦ ODDZHow to playType artboardPlay now ↗\"",
+    "msg": "a <div> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div.sheet.wrap \"✦ ODDZHow to playType artboardPlay now ↗\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "main#main > section.hero \"THE DAILY COMPARISON GAMEWhat arethe Odd\"",
+    "msg": "the section needs exactly one in-flow child .wrap (it has 2 in-flow children, 0 .wrap) (and 3 more like it: \"THE RULES♠ ♥ ♦ ♣How to p\", \"ODDZ DESIGN STUDIO● ● ●T\", \"✦ ODDZBack to top ↑\") (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "main#main > section.hero \"THE DAILY COMPARISON GAMEWhat arethe Odd\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "main#main > section.hero > div.composition \"THE DAILY COMPARISON GAMEWhat arethe Odd\"",
+    "msg": "the two columns of the split start 71px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+    "fix": "top-align both columns of the split (align-items: start)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "main#main > section.hero > div.composition \"THE DAILY COMPARISON GAMEWhat arethe Odd\""
+    ]
+   },
+   {
+    "check": "contrast",
+    "where": "div.deck > div.card.blue > div.inset > b:nth-of-type(1) \"A\"",
+    "msg": "body text over a effect reads at 3.9:1 at its worst tenth (needs 4.5:1)",
+    "fix": "put the text on a calm part of the picture, or on a solid panel",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "contrast"
+    ],
+    "wheres": [
+     "div.deck > div.card.blue > div.inset > b:nth-of-type(1) \"A\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#rules p \"Choose an answer for each of the\"",
+    "msg": "starts at x 510; the lines are 72 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#rules p \"Choose an answer for each of the\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#rules h3 \"See the numbers\"",
+    "msg": "starts at x 948; the lines are 72 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#rules h3 \"See the numbers\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#rules p \"Review your answers and compare \"",
+    "msg": "starts at x 948; the lines are 72 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#rules p \"Review your answers and compare \""
+    ]
+   },
+   {
+    "check": "screen-short",
+    "where": "section.hero section.hero \"THE DAILY COMPARISON GAMEWhat ar\"",
+    "msg": "816px tall; one screen under the nav is 900px",
+    "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-short"
+    ],
+    "wheres": [
+     "section.hero section.hero \"THE DAILY COMPARISON GAMEWhat ar\""
+    ]
+   },
+   {
+    "check": "hero-fold",
+    "where": "section.hero section.hero \"THE DAILY COMPARISON GAMEWhat ar\"",
+    "msg": "starts at y 84, not under the nav",
+    "fix": "the hero fills the first screen alone, its button inside it",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "hero-fold"
+    ],
+    "wheres": [
+     "section.hero section.hero \"THE DAILY COMPARISON GAMEWhat ar\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "copy-buttons",
+    "where": "div.sheet.wrap > header > a.navplay \"Play now ↗\"",
+    "msg": "\"Play now ↗\" does not start with a verb (book, buy, try, start, get, see...) (and 4 more like it: \"Play today’s challenge ↗\", \"Preview Chubbo ↗\", \"Preview Boxing ↗\", \"Preview Boska ↗\")",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "div.sheet.wrap > header > a.navplay \"Play now ↗\"",
+    "msg": "3 labels for one target /ODDZ-Playable.html: \"Play now ↗\", \"Play today’s challenge ↗\", \"Play ODDZ ↗\"",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "(the page)",
+    "msg": "the main action \"Play today’s challenge\" does not read word for word the same in the closing section",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "contrast",
+    "where": "div.deck > div.card.red > div.inset > strong \"♥\"",
+    "msg": "large text over a effect reads at 2.4:1 at its worst tenth (needs 3:1)",
+    "fix": "put the text on a calm part of the picture, or on a solid panel",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#main > section.hero / section#rules",
+    "msg": "119px between these sections, -29% against the median 167px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#rules / section#type",
+    "msg": "214px between these sections, +29% against the median 167px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "hole",
+    "where": "section#type \"Type artboard\"",
+    "msg": "an empty hole 726x242px inside the section (27% of the screen's height), with content above and below it",
+    "fix": "close the empty space: move the content together, or give the space the visual it lacks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "one-screen",
+    "where": "section#rules \"How to play\"",
+    "msg": "1 section is shorter than the screen, so the next one's heading or picture shows with it: \"How to play\" is 719px of the 900px under the nav, and \"Type artboard\" shows below it",
+    "fix": "give each section the screen (min-height: 100svh less the nav, its content centred), or join two short ones into one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "motion-layer",
+    "where": "html",
+    "msg": "motion.css is loaded but <html> carries no data-motion: the hover layer stays off",
+    "fix": "link assets/motion/motion.css after cards.css and keep data-motion on <html> (both, or neither)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "share-meta",
+    "where": "head",
+    "msg": "the head lacks og:image, twitter:card, an icon, theme-color: a shared link shows no picture or title of its own",
+    "fix": "copy the head block of starter.html: og tags, twitter:card, the icon and theme-color (references/system.md, Head)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "heading-scale",
+    "where": "section#type > div.specimens > article.specimen:nth-of-type(1) > div.sample \"ODDZ What are the Oddz?\"",
+    "msg": "3 lines of plain text set larger than the section headings (68px against h2 46px)",
+    "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "grounds",
+    "where": "section#type > div.specimens > article.specimen:nth-of-type(1) \"Chubbo ODDZ What are the Oddz? Rounded s\"",
+    "msg": "4 flat grounds across the page (#faf8f1 section x3, #f0ede4 band, #bdd2e3 band, #ecc2ce band): three at most (the base, a surface, an inverse)",
+    "fix": "three flat grounds at most (the base, one surface, one inverse): lay the other bands on one of them",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 70,
+   "layout": 13
+  }
+ },
+ "open": [
+  {
+   "check": "spill",
+   "where": "div.art > div.deck > div.card.face > div.inset \"? ? ?\"",
+   "msg": "runs 95px past the right edge of the panel it sits on (div.composition > div.art > div.deck > div.card.blue)",
+   "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "spill"
+   ],
+   "wheres": [
+    "div.art > div.deck > div.card.face > div.inset \"? ? ?\""
+   ]
+  },
+  {
+   "check": "spill",
+   "where": "div.deck > div.card.face > div.inset > div.medal \"?\"",
+   "msg": "runs 85px past the right edge of the panel it sits on (div.art > div.deck > div.card.blue > div.inset)",
+   "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "spill"
+   ],
+   "wheres": [
+    "div.deck > div.card.face > div.inset > div.medal \"?\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#rules \"How to play\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#rules \"How to play\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#type \"Type artboard\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#type \"Type artboard\""
+   ]
+  },
+  {
+   "check": "card-visual",
+   "where": "section#type > div.specimens \"Chubbo ODDZ What are the Oddz? Rounded s\"",
+   "msg": "3 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+   "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "card-visual"
+   ],
+   "wheres": [
+    "section#type > div.specimens \"Chubbo ODDZ What are the Oddz? Rounded s\""
+   ]
+  },
+  {
+   "check": "button-styles",
+   "where": "(the page)",
+   "msg": "3 button styles on the page: pill, outline #191917 x1 (\"Play now ↗\"); pill, fill #191917 x2 (\"Play today’s challenge ↗\"); pill, fill #faf8f1, outline #191917 x3 (\"Preview Chubbo ↗\")",
+   "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "button-styles"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "copy-headline",
+   "where": "h1#title \"What are the Oddz?\"",
+   "msg": "\"What are the Oddz?\" does not name what is sold (daily comparison game, daily, comparison, game, from flags)",
+   "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headline"
+   ],
+   "wheres": [
+    "h1#title \"What are the Oddz?\""
+   ]
+  },
+  {
+   "check": "copy-headings",
+   "where": "section#rules > h2 \"How to play\"",
+   "msg": "\"How to play\" names no product, part, place or section (4 headings like it; at most one brand line per page) (and 3 more like it: \"Make your pick\", \"See the numbers\", \"Type artboard\")",
+   "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headings"
+   ],
+   "wheres": [
+    "section#rules > h2 \"How to play\""
+   ]
+  },
+  {
+   "check": "tilt",
+   "where": "div.composition > div.art > div.deck > div.card.blue \"A ♠ A\"",
+   "msg": "rotated -22.0° (and 1 more like it: \"? ? ?\")",
+   "fix": "set it straight",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "tilt"
+   ],
+   "wheres": [
+    "div.composition > div.art > div.deck > div.card.blue \"A ♠ A\""
+   ]
+  },
+  {
+   "check": "tilt",
+   "where": "div.composition > div.art > div.deck > div.card.red \"B ♥ B\"",
+   "msg": "rotated 22.0°",
+   "fix": "set it straight",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "tilt"
+   ],
+   "wheres": [
+    "div.composition > div.art > div.deck > div.card.red \"B ♥ B\""
+   ]
+  },
+  {
+   "check": "run-on",
+   "where": "h1#title \"What arethe Oddz?\"",
+   "msg": "\"the | Oddz?\": the heading runs its first sentence into the grey second one with no stop",
+   "fix": "end the heading's first sentence with a full stop before its grey second one (\"Rooms and prices. Breakfast included.\")",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "run-on"
+   ],
+   "wheres": [
+    "h1#title \"What arethe Oddz?\""
+   ]
+  },
+  {
+   "check": "hero-enter",
+   "where": "main#main > section.hero",
+   "msg": "the hero does not enter on load: no data-enter on the hero and no head line setting html.m-enter (motion.md, The hero's entrance)",
+   "fix": "put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-enter"
+   ],
+   "wheres": [
+    "main#main > section.hero"
+   ]
+  },
+  {
+   "check": "moment-none",
+   "where": "(the page)",
+   "msg": "a gaming page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+   "fix": "deal one (moments.mjs pick --page gaming) and mount it in its own section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "moment-none"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "hero-screen",
+   "where": "main#main > section.hero > div.folio > span:nth-of-type(1) \"DAILY FIVE\"",
+   "msg": "\"DAILY FIVE\" ends at 882px, below the hero's content line at 876px (the 900px screen less 24px) (SR-1)",
+   "fix": "keep the hero's content between the nav and 24px above the fold (and the action bar): shorten the picture or the text; a docked strip 96px at most",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-screen"
+   ],
+   "wheres": [
+    "main#main > section.hero > div.folio > span:nth-of-type(1) \"DAILY FIVE\""
+   ]
+  },
+  {
+   "check": "hero-screen",
+   "where": "main#main > section.hero > div.folio > span:nth-of-type(2) \"5 QUESTIONS 2 CHOICES\"",
+   "msg": "\"5 QUESTIONS 2 CHOICES\" ends at 882px, below the hero's content line at 876px (the 900px screen less 24px) (SR-1)",
+   "fix": "keep the hero's content between the nav and 24px above the fold (and the action bar): shorten the picture or the text; a docked strip 96px at most",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-screen"
+   ],
+   "wheres": [
+    "main#main > section.hero > div.folio > span:nth-of-type(2) \"5 QUESTIONS 2 CHOICES\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "div.sheet.wrap > footer \"✦ ODDZBack to top ↑\"",
+   "msg": "the section is 104px tall (0.1 screens), 796px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "div.sheet.wrap > footer \"✦ ODDZBack to top ↑\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#rules \"THE RULES♠ ♥ ♦ ♣How to play♦Compare the \"",
+   "msg": "the section is 719px tall (0.8 screens), 181px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height",
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "section#rules \"THE RULES♠ ♥ ♦ ♣How to play♦Compare the \"",
+    "#rules section \"THE RULES♠ ♥ ♦ ♣How to play♦Comp\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#type \"ODDZ DESIGN STUDIO● ● ●Type artboardSame\"",
+   "msg": "the section is 854px tall (0.9 screens), 46px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height",
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "section#type \"ODDZ DESIGN STUDIO● ● ●Type artboardSame\"",
+    "#type section \"ODDZ DESIGN STUDIO● ● ●Type artb\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "main#main > section.hero \"THE DAILY COMPARISON GAMEWhat arethe Odd\"",
+   "msg": "the section starts at 84px, 84px below the screen grid (0 x 900px): sections start on whole screens (SR-2)",
+   "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "main#main > section.hero \"THE DAILY COMPARISON GAMEWhat arethe Odd\""
+   ]
+  },
+  {
+   "check": "section-air",
+   "where": "section#rules > div.sectiontop \"THE RULES♠ ♥ ♦ ♣\"",
+   "msg": "a bottom border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+   "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-air"
+   ],
+   "wheres": [
+    "section#rules > div.sectiontop \"THE RULES♠ ♥ ♦ ♣\""
+   ]
+  },
+  {
+   "check": "section-air",
+   "where": "section#type > div.sectiontop \"ODDZ DESIGN STUDIO● ● ●\"",
+   "msg": "a bottom border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+   "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-air"
+   ],
+   "wheres": [
+    "section#type > div.sectiontop \"ODDZ DESIGN STUDIO● ● ●\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "section#type \"ODDZ DESIGN STUDIO● ● ●Type artboardSame\"",
+   "msg": "the screen at scroll 900px (stride 1) shows 181px of section 3 and the content of 2 sections, over 24px each beside section 2: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "section#type \"ODDZ DESIGN STUDIO● ● ●Type artboardSame\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "div.sheet.wrap > footer \"✦ ODDZBack to top ↑\"",
+   "msg": "the screen at scroll 1677px (the top of section 4) shows 104px of section 4 and the content of 2 sections, over 24px each beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "div.sheet.wrap > footer \"✦ ODDZBack to top ↑\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "section#rules \"THE RULES♠ ♥ ♦ ♣How to play♦Compare the \"",
+   "msg": "the screen at scroll 84px (the top of section 1) shows 84px of section 2 beside section 1: a screen shows one section (another may peek 8px, 24px WARN) (and 1 more like it: scroll 1619px) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section",
+    "neighbour"
+   ],
+   "wheres": [
+    "section#rules \"THE RULES♠ ♥ ♦ ♣How to play♦Compare the \"",
+    "#rules section \"THE RULES♠ ♥ ♦ ♣How to play♦Comp\""
+   ]
+  },
+  {
+   "check": "one-heading",
+   "where": "section#type > h2 \"Type artboard\"",
+   "msg": "headings of two sections show whole on one screen at 2 of 34 scroll positions (5.9%; at scroll 1000, 1050px), here with \"How to play\": at most 3% on a desktop (SR-5)",
+   "fix": "make the sections one screen tall so their headings sit a screen apart and two never share one",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-heading"
+   ],
+   "wheres": [
+    "section#type > h2 \"Type artboard\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "a.skip \"Skip to content\"",
+   "msg": "a <a> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "a.skip \"Skip to content\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div.sheet.wrap \"✦ ODDZHow to playType artboardPlay now ↗\"",
+   "msg": "a <div> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div.sheet.wrap \"✦ ODDZHow to playType artboardPlay now ↗\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "main#main > section.hero \"THE DAILY COMPARISON GAMEWhat arethe Odd\"",
+   "msg": "the section needs exactly one in-flow child .wrap (it has 2 in-flow children, 0 .wrap) (and 3 more like it: \"THE RULES♠ ♥ ♦ ♣How to p\", \"ODDZ DESIGN STUDIO● ● ●T\", \"✦ ODDZBack to top ↑\") (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "main#main > section.hero \"THE DAILY COMPARISON GAMEWhat arethe Odd\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "main#main > section.hero > div.composition \"THE DAILY COMPARISON GAMEWhat arethe Odd\"",
+   "msg": "the two columns of the split start 71px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+   "fix": "top-align both columns of the split (align-items: start)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "main#main > section.hero > div.composition \"THE DAILY COMPARISON GAMEWhat arethe Odd\""
+   ]
+  },
+  {
+   "check": "contrast",
+   "where": "div.deck > div.card.blue > div.inset > b:nth-of-type(1) \"A\"",
+   "msg": "body text over a effect reads at 3.9:1 at its worst tenth (needs 4.5:1)",
+   "fix": "put the text on a calm part of the picture, or on a solid panel",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "contrast"
+   ],
+   "wheres": [
+    "div.deck > div.card.blue > div.inset > b:nth-of-type(1) \"A\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#rules p \"Choose an answer for each of the\"",
+   "msg": "starts at x 510; the lines are 72 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#rules p \"Choose an answer for each of the\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#rules h3 \"See the numbers\"",
+   "msg": "starts at x 948; the lines are 72 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#rules h3 \"See the numbers\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#rules p \"Review your answers and compare \"",
+   "msg": "starts at x 948; the lines are 72 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#rules p \"Review your answers and compare \""
+   ]
+  },
+  {
+   "check": "screen-short",
+   "where": "section.hero section.hero \"THE DAILY COMPARISON GAMEWhat ar\"",
+   "msg": "816px tall; one screen under the nav is 900px",
+   "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-short"
+   ],
+   "wheres": [
+    "section.hero section.hero \"THE DAILY COMPARISON GAMEWhat ar\""
+   ]
+  },
+  {
+   "check": "hero-fold",
+   "where": "section.hero section.hero \"THE DAILY COMPARISON GAMEWhat ar\"",
+   "msg": "starts at y 84, not under the nav",
+   "fix": "the hero fills the first screen alone, its button inside it",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "hero-fold"
+   ],
+   "wheres": [
+    "section.hero section.hero \"THE DAILY COMPARISON GAMEWhat ar\""
+   ]
+  }
+ ],
+ "waived": [],
+ "warnCount": 12,
+ "at": "2026-11-30T10:40:03.782Z",
+ "openTold": true
+}

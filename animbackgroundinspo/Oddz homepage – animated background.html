@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Oddz – What are the Oddz?</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800;900&family=DM+Mono:wght@500&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FBF8F1;--ink:#1a1816;--red:#C2004B;--blue:#3F7FB8;--paper:#ffffff;--muted:#4a4641;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15120f;--ink:#f6f0e6;--paper:#26211c;--muted:#b9b1a5}}
+:root[data-theme="dark"]{--bg:#15120f;--ink:#f6f0e6;--paper:#26211c;--muted:#b9b1a5}
+*{box-sizing:border-box;margin:0}
+html,body{min-height:100%}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
+.stage{position:relative;min-height:100vh;overflow:hidden;
+background:radial-gradient(circle,color-mix(in srgb,var(--ink) 14%,transparent) 1px,transparent 1.5px) 0 0/26px 26px,var(--bg)}
+.glow{position:absolute;inset:0;pointer-events:none;
+background:radial-gradient(600px 420px at 78% 30%,color-mix(in srgb,var(--blue) 18%,transparent),transparent 70%),
+radial-gradient(560px 420px at 88% 78%,color-mix(in srgb,var(--red) 16%,transparent),transparent 70%)}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+.fade{position:absolute;inset:0;pointer-events:none;
+background:linear-gradient(90deg,var(--bg) 0%,var(--bg) 22%,color-mix(in srgb,var(--bg) 0%,transparent) 62%)}
+.wrap{position:relative;z-index:2;max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,96px);min-height:100vh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;justify-content:space-between;padding:28px 0 22px;border-bottom:2px solid var(--ink)}
+.logo{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:30px;letter-spacing:-.02em}
+.logo b{color:var(--red)}
+nav{display:flex;gap:32px;font-weight:600;font-size:15px}
+nav a{color:var(--ink);text-decoration:none;opacity:.85}nav a:hover{opacity:1;color:var(--red)}
+.pill{border:1.5px solid var(--ink);border-radius:999px;padding:12px 24px;font-weight:600;color:var(--ink);text-decoration:none;font-size:15px;transition:.2s}
+.pill:hover{background:var(--ink);color:var(--bg)}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;padding:60px 0 80px}
+.eyebrow{font-family:'DM Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;display:flex;align-items:center;gap:10px;margin-bottom:22px}
+.eyebrow i{width:10px;height:10px;border-radius:50%;background:var(--red);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px color-mix(in srgb,var(--red) 0%,transparent);opacity:.6}0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--red) 45%,transparent)}}
+h1{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:clamp(56px,9vw,132px);line-height:.92;letter-spacing:-.045em;max-width:9ch}
+h1 span{color:var(--red)}
+p.sub{margin-top:30px;font-size:19px;line-height:1.65;color:var(--muted);max-width:30ch}
+.cta{margin-top:36px;align-self:flex-start;display:inline-flex;gap:18px;align-items:center;background:var(--ink);color:var(--bg);padding:20px 30px;border-radius:999px;font-weight:600;font-size:17px;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.cta:hover{transform:translateY(-3px);box-shadow:0 14px 30px -10px var(--red)}
+@media(max-width:720px){nav{display:none}.fade{background:linear-gradient(180deg,var(--bg) 0%,color-mix(in srgb,var(--bg) 55%,transparent) 70%)}}
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="glow"></div>
+  <canvas id="c"></canvas>
+  <div class="fade"></div>
+  <div class="wrap">
+    <header>
+      <div class="logo"><b>?</b>ODDZ</div>
+      <nav><a href="#how">How to play</a><a href="#board">Leaderboard</a></nav>
+      <a class="pill" href="#play">Play now ↗</a>
+    </header>
+    <main>
+      <div class="eyebrow"><i></i>The daily comparison game</div>
+      <h1>What are the <span>Oddz?</span></h1>
+      <p class="sub">Five questions. Two choices each. Pick the higher number and see how your instincts stack up.</p>
+      <a class="cta" href="#play">Play today’s challenge <span>↗</span></a>
+    </main>
+  </div>
+</div>
+<script>
+(function(){
+var cv=document.getElementById('c'),ctx=cv.getContext('2d'),W,H,dpr,cards=[],mx=0,my=0,tx=0,ty=0;
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var RED='#C2004B',BLUE='#3F7FB8',paper,ink;
+function theme(){var s=getComputedStyle(document.documentElement);paper=s.getPropertyValue('--paper').trim()||'#fff';ink=s.getPropertyValue('--ink').trim()||'#1a1816'}
+theme();matchMedia('(prefers-color-scheme: dark)').addEventListener('change',theme);
+function rnd(a,b){return a+Math.random()*(b-a)}
+function make(init){var t=['A','B','?','A','B','?','N'][Math.floor(Math.random()*7)];
+ return{t:t,n:Math.floor(rnd(2,99)),x:rnd(W*.3,W*1.05),y:init?rnd(-100,H+100):H+120,z:rnd(.35,1),r:rnd(-.6,.6),vr:rnd(-.004,.004),vy:rnd(.12,.4)}}
+function resize(){dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+ var n=Math.round(Math.min(26,Math.max(10,W*H/52000)));cards=[];for(var i=0;i<n;i++)cards.push(make(true))}
+function rr(x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath()}
+function draw(c){var w=74,h=104,s=c.z;
+ ctx.save();ctx.translate(c.x+tx*s*28,c.y+ty*s*28);ctx.rotate(c.r);ctx.scale(s,s);ctx.globalAlpha=.25+.7*c.z;
+ ctx.shadowColor='rgba(0,0,0,.18)';ctx.shadowBlur=18;ctx.shadowOffsetY=8;
+ var col=c.t==='A'?BLUE:c.t==='B'?RED:paper;
+ rr(-w/2,-h/2,w,h,9);ctx.fillStyle=col;ctx.fill();ctx.shadowColor='transparent';
+ ctx.lineWidth=1.5;ctx.strokeStyle=c.t==='?'||c.t==='N'?ink:'rgba(255,255,255,.55)';
+ if(c.t==='N'){ctx.fillStyle=paper;ctx.fill()}
+ rr(-w/2+6,-h/2+6,w-12,h-12,5);ctx.stroke();
+ ctx.textAlign='center';ctx.textBaseline='middle';
+ if(c.t==='A'||c.t==='B'){ctx.strokeStyle='rgba(0,0,0,.18)';ctx.lineWidth=1;
+  for(var k=1;k<6;k++){ctx.beginPath();ctx.arc(0,0,k*6,0,7);ctx.stroke()}
+  ctx.fillStyle='#fff';ctx.font='800 17px "Playfair Display",Georgia,serif';ctx.fillText(c.t,-w/2+17,-h/2+19);
+  ctx.fillStyle='rgba(0,0,0,.8)';ctx.font='26px serif';ctx.fillText(c.t==='A'?'♠':'♥',0,2)}
+ else if(c.t==='?'){ctx.fillStyle=ink;ctx.font='900 44px "Playfair Display",Georgia,serif';ctx.fillText('?',0,2)}
+ else{ctx.fillStyle=ink;ctx.font='900 38px "Playfair Display",Georgia,serif';ctx.fillText(c.n,0,2)}
+ ctx.restore()}
+function frame(){ctx.clearRect(0,0,W,H);tx+=(mx-tx)*.05;ty+=(my-ty)*.05;
+ cards.sort(function(a,b){return a.z-b.z});
+ for(var i=0;i<cards.length;i++){var c=cards[i];if(!reduce){c.y-=c.vy*c.z;c.r+=c.vr;c.x+=Math.sin(c.y/90+i)*.15*c.z}
+  if(c.y<-140){cards[i]=make(false)}draw(c)}
+ if(!reduce)requestAnimationFrame(frame)}
+addEventListener('pointermove',function(e){mx=e.clientX/W-.5;my=e.clientY/H-.5});
+addEventListener('resize',function(){resize();if(reduce)frame()});
+resize();frame();
+})();
+</script>
+</body>
+</html>

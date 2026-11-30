@@ -1,0 +1,8 @@
+/* Chubbo — via fontshare */
+@font-face {
+  font-family: 'Chubbo';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('./fonts/chubbo-700-normal-9db186f1.woff2') format('woff2');
+}
