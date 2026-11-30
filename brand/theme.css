@@ -3,7 +3,6 @@
   --paper: #111b2b;
   --ink: #f7f1e7;
   --red: #f05b82;
-  --pink: #56364f;
   --blue: #426c91;
   --line: rgba(247,241,231,.68);
   --muted: #c5bdba;
@@ -46,8 +45,12 @@
 }
 :root[data-theme="midnight"] .blue .inset b { color: var(--ink); }
 :root[data-theme="midnight"] :is(.pick:first-child, #marks .hit, .rankings tbody tr:nth-child(2)) { background: var(--blue); }
-:root[data-theme="midnight"] :is(.pick:nth-child(2), #marks .miss, .rankings tbody tr:nth-child(1)) { background: var(--pink); }
+:root[data-theme="midnight"] :is(.pick:nth-child(2), #marks .miss, .rankings tbody tr:nth-child(1)) {
+  background: var(--red);
+  color: var(--paper);
+}
 :root[data-theme="midnight"] .pick b { color: var(--ink); }
+:root[data-theme="midnight"] .pick:nth-child(2) b { color: var(--paper); }
 :root[data-theme="midnight"] :is(#next, #enterRound, form button, #daily[aria-pressed="true"]) { color: var(--paper); }
 :root[data-theme="midnight"] progress { background: var(--midnight-edge); accent-color: var(--red); }
 :root[data-theme="midnight"] progress::-webkit-progress-bar { background: var(--midnight-edge); }

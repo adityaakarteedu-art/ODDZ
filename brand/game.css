@@ -14,7 +14,31 @@ h2{font:900 clamp(42px,6vw,80px)/1 Boska,serif;letter-spacing:-.048em;margin:32p
 .pick.win b::after{content:'✓ Correct'}.pick.loss b::after{content:'× Incorrect'}.pick.win,.pick.loss{outline:2px solid var(--ink);outline-offset:-3px}
 #feedback{max-width:62ch}#feedback p{margin:22px 0 0}#next{margin-top:20px}
 #marks{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:22px}#marks:empty{display:none}#marks span{display:grid;place-items:center;width:44px;height:52px;border:1px solid;border-radius:3px;font-size:24px}#marks .hit{background:#d3e2ed}#marks .miss{background:#f3d6df}
-dialog{width:min(440px,90vw);padding:28px;color:inherit}dialog h2{font-size:40px;margin:0}dialog input{display:block;width:100%;padding:10px;border:1px solid;background:white}dialog::backdrop{background:#19191799}
+#playerDialog {
+  width: min(440px, calc(100vw - 32px));
+  padding: clamp(20px, 5vw, 30px);
+  color: inherit;
+  border-radius: 8px;
+}
+#playerDialog::backdrop { background: #19191799; }
+#playerForm { display: grid; gap: 22px; }
+#playerDialog h2 { font-size: clamp(30px, 6vw, 40px); margin: 0; }
+#nameIntro { margin: 10px 0 0; }
+.name-field { display: grid; gap: 10px; }
+.name-field label { font-size: .875rem; font-weight: 700; }
+#playerName {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  background: var(--paper);
+}
+#playerName:focus-visible { outline-offset: 2px; }
+#playerName[aria-invalid="true"] { border-color: var(--red); }
+#nameError { margin: 0; font-size: .875rem; }
+#nameError:empty { display: none; }
+#playerForm button { min-height: 44px; font-weight: 650; }
 :focus-visible{outline:3px solid #23567e;outline-offset:4px}
 @media(prefers-reduced-motion:no-preference){.answer-hit{animation:lift .36s ease-out}.answer-miss{animation:shake .32s ease-out}@keyframes lift{45%{transform:translateY(-6px);box-shadow:3px 8px var(--ink)}}@keyframes shake{25%,65%{transform:translateX(-4px)}45%,80%{transform:translateX(3px)}}}
 @media(max-width:600px){#choices{grid-template-columns:1fr}.pick{min-height:90px;gap:8px;padding:14px}header span{max-width:14ch;text-align:right}nav{gap:8px;font-size:10px}nav button{padding:9px}h2{margin:24px 0}}

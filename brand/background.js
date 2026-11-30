@@ -70,6 +70,40 @@
     return image;
   }
 
+  function coinSprite() {
+    if (sprites.has("coin")) return sprites.get("coin");
+    const image = document.createElement('canvas');
+    image.width = image.height = 128;
+    const pen = image.getContext('2d');
+    pen.translate(64, 64);
+
+    const gold = pen.createLinearGradient(-40, -44, 35, 43);
+    gold.addColorStop(0, '#ffe6a3');
+    gold.addColorStop(.38, '#ce8f2c');
+    gold.addColorStop(.63, '#f7d47a');
+    gold.addColorStop(1, '#a76418');
+    pen.fillStyle = gold;
+    pen.strokeStyle = '#905a19';
+    pen.lineWidth = 3;
+    pen.beginPath();
+    pen.arc(0, 0, 46, 0, Math.PI * 2);
+    pen.fill();
+    pen.stroke();
+    pen.strokeStyle = '#8a551c';
+    pen.lineWidth = 1.4;
+    pen.beginPath();
+    pen.arc(0, 0, 39, 0, Math.PI * 2);
+    pen.stroke();
+
+    pen.fillStyle = '#744415';
+    pen.textAlign = 'center';
+    pen.textBaseline = 'middle';
+    pen.font = 'bold 56px Georgia, serif';
+    pen.fillText('$', 0, 2);
+    sprites.set('coin', image);
+    return image;
+  }
+
   function makeCard(depth) {
     const type = types[Math.floor(Math.random() * types.length)];
     return {
@@ -100,7 +134,13 @@
       const scale = card.depth * (width <= 720 ? .78 : 1);
       ctx.scale(scale, scale);
       ctx.globalAlpha = (.12 + .30 * card.depth) * fade;
-      ctx.drawImage(sprite(card.label), -56, -68, 112, 142);
+      if (card.coin) {
+        const faceWidth = Math.max(.11, Math.abs(Math.cos(card.flip)));
+        ctx.scale(faceWidth, 1);
+        ctx.drawImage(coinSprite(), -42, -42, 84, 84);
+      } else {
+        ctx.drawImage(sprite(card.label), -56, -68, 112, 142);
+      }
       ctx.restore();
     }
   }
@@ -114,6 +154,7 @@
     cards.forEach((card, index) => {
       card.y -= card.speed * card.depth * step;
       card.rotation += card.spin * step;
+      if (card.coin) card.flip += card.flipSpeed * step;
       card.x += Math.sin(card.y / 90 + index) * .15 * card.depth * step;
     });
     paint();
@@ -127,8 +168,21 @@
     canvas.width = Math.round(width * ratio);
     canvas.height = Math.round(height * ratio);
     ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
-    const count = Math.round(Math.min(26, Math.max(10, width * height / 52000)));
+    const baseCount = Math.round(Math.min(26, Math.max(10, width * height / 52000)));
+    const density = .8;
+    const count = Math.round(baseCount * density);
+    const coinCount = Math.round(Math.max(3, Math.round(baseCount / 5)) * density);
     cards = Array.from({ length: count }, (_, index) => makeCard(.35 + .65 * index / (count - 1)));
+    for (let i = 0; i < coinCount; i++) {
+      const coin = makeCard(random(.55, .9));
+      coin.coin = true;
+      coin.x = random(width * .47, width * .95);
+      coin.y = height * (i + .5) / coinCount;
+      coin.flip = i * Math.PI;
+      coin.flipSpeed = random(.024, .046);
+      cards.push(coin);
+    }
+    cards.sort((a, b) => a.depth - b.depth);
     paint();
   }
 

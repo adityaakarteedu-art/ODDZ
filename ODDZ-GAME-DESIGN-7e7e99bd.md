@@ -15,7 +15,7 @@ One scored attempt per day is the working design. What happens when a player clo
 
 ## Timing and scoring
 
-Each question has a **15-second timer**. Scoring uses integer points in Daily Five and Practice.
+Each question has a **15-second timer**. Scoring uses integer points in Daily Five.
 
 | Event | Points |
 | --- | ---: |
@@ -38,7 +38,7 @@ Start with around 50 entries. A bank of 100 is a possible expansion. Give each e
 
 ### Existing question library
 
-The playable bank contains 200 comparisons across four categories. Practice includes all 200. The expanded bank enters the Daily Five selection pool on December 1, 2026. The text library includes sources for the 100 new questions.
+The playable bank contains 200 comparisons across four categories. The expanded bank enters the Daily Five selection pool on December 1, 2026. The text library includes sources for the 100 new questions.
 
 The project’s ODDZ.pdf contains 50 prewritten comparisons with an answer key and difficulty ratings. The four categories are The World Is Weird, Food & Crops, Space Is Ridiculous, and Food Systems & Aquatic Life. Use it as an editorial starting point. Fifty finished comparisons can fill up to 10 daily rounds before curation. The longer-run schedule needs a separate bank of reusable entries and validated pairs.
 

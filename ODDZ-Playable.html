@@ -1,6 +1,17 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ODDZ · The daily comparison game</title>
 <link rel="stylesheet" href="brand/Boxing.css"><link rel="stylesheet" href="brand/Boska.css"><link rel="stylesheet" href="brand/game.css"><link rel="stylesheet" href="brand/wordmark.css"><link rel="stylesheet" href="brand/theme.css"><script src="brand/theme.js"></script><link rel="stylesheet" href="brand/background.css"><script defer src="brand/background.js"></script>
-<main><svg class="logo-filter" width="0" height="0" aria-hidden="true"><defs><filter id="oddz-logo-ink" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -.26 -.86 -.08 0 1.10" result="ink-mask"/><feComposite in="ink-mask" in2="SourceAlpha" operator="in" result="logo-alpha"/><feFlood flood-color="currentColor"/><feComposite in2="logo-alpha" operator="in"/></filter></defs></svg><header><h1><a href="index.html" aria-label="ODDZ home"><img class="wordmark-icon" src="brand/oddz-icon.png" alt=""> ODDZ</a></h1><span>The daily comparison game</span></header><div id="welcome"><button id="enterRound">Open daily challenge →</button></div><dialog id="playerDialog" aria-labelledby="nameTitle"><form id="playerForm"><h2 id="nameTitle">Join the leaderboard</h2><p>Your display name will appear with your best Daily Five score.</p><label for="playerName">Display name</label><input id="playerName" name="name" maxlength="32" required autofocus><p id="nameError" role="alert"></p><button type="submit">Start daily challenge</button></form></dialog><div id="round" hidden><nav aria-label="Game mode"><button id="daily">Daily five</button><button id="resetDaily" type="button" hidden>Reset Daily Five</button><button id="restartPractice" type="button" hidden>Restart practice</button><a id="boardLink" href="index.html#leaderboard">Leaderboard ↗</a><button id="sound" type="button" aria-label="Answer sounds">Sound on</button></nav><section><div class="meta"><span id="tag"></span><span id="count"></span></div><progress id="bar" max="15" value="15" aria-label="Seconds remaining"></progress><h2 id="title" tabindex="-1"></h2><div id="marks"></div><div id="choices"></div><div id="feedback" aria-live="polite"></div><button hidden id="next"></button></section></div></main>
+<main><svg class="logo-filter" width="0" height="0" aria-hidden="true"><defs><filter id="oddz-logo-ink" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -.26 -.86 -.08 0 1.10" result="ink-mask"/><feComposite in="ink-mask" in2="SourceAlpha" operator="in" result="logo-alpha"/><feFlood flood-color="currentColor"/><feComposite in2="logo-alpha" operator="in"/></filter></defs></svg><header><h1><a href="index.html" aria-label="ODDZ home"><img class="wordmark-icon" src="brand/oddz-icon.png" alt=""> ODDZ</a></h1><span>The daily comparison game</span></header><div id="welcome"><button id="enterRound">Open daily challenge →</button></div><dialog id="playerDialog" aria-labelledby="nameTitle" aria-describedby="nameIntro"><form id="playerForm">
+  <div class="name-intro">
+    <h2 id="nameTitle">Join the leaderboard</h2>
+    <p id="nameIntro">Your name appears next to your best Daily Five score.</p>
+  </div>
+  <div class="name-field">
+    <label for="playerName">Display name</label>
+    <input id="playerName" name="name" autocomplete="nickname" maxlength="32" aria-describedby="nameError" required autofocus>
+    <p id="nameError" role="alert"></p>
+  </div>
+  <button type="submit">Start daily challenge</button>
+</form></dialog><div id="round" hidden><nav aria-label="Game mode"><button id="daily">Daily five</button><button id="resetDaily" type="button" hidden>Reset Daily Five</button><a id="boardLink" href="index.html#leaderboard">Leaderboard ↗</a><button id="sound" type="button" aria-label="Answer sounds">Sound on</button></nav><section><div class="meta"><span id="tag"></span><span id="count"></span></div><progress id="bar" max="15" value="15" aria-label="Seconds remaining"></progress><h2 id="title" tabindex="-1"></h2><div id="marks"></div><div id="choices"></div><div id="feedback" aria-live="polite"></div><button hidden id="next"></button></section></div></main>
 <script src="brand/game-feedback.js"></script><script src="brand/scoring.js"></script><script src="brand/questions.js"></script><script src="brand/leaderboard.js"></script><script>
 const $=id=>document.getElementById(id);
 const today=()=>new Date().toLocaleDateString('sv-SE');
@@ -8,7 +19,7 @@ const today=()=>new Date().toLocaleDateString('sv-SE');
 // Temporary control for local development.
 const localTesting = location.protocol === 'file:' || ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
 
-let mode,key,deck,state,day;const memory={};
+let key,deck,state,day;const memory={};
 function save(){memory[key]=state;try{localStorage.setItem(key,JSON.stringify(state))}catch{}}
 let timerFrame = 0;
 let timerExpiry = 0;
@@ -53,7 +64,7 @@ function finishQuestion(pick) {
   state.seconds.push(answer === null ? 0 : Math.ceil(remaining / 1000));
   state.picks.push(answer);
   playAnswerCue(answer === question.win);
-  if (mode === 'daily' && state.picks.length === deck.length) {
+  if (state.picks.length === deck.length) {
     state.earnedAt = Date.now();
     recordDailyScore();
   }
@@ -69,30 +80,23 @@ function render() {
   const done = !question;
   const pick = state.picks[i];
   const answered = pick !== undefined;
-  $('daily').setAttribute('aria-pressed', mode === 'daily');
-  $('resetDaily').hidden = !localTesting || mode !== 'daily';
-  $('restartPractice').hidden = mode !== 'practice';
+  $('daily').setAttribute('aria-pressed', 'true');
+  $('resetDaily').hidden = !localTesting;
   $('choices').replaceChildren();
   $('feedback').textContent = '';
   $('bar').hidden = done;
   $('bar').value = answered ? (state.timeLeft ?? 0) / 1000 : questionDuration / 1000;
   $('count').textContent = done ? 'Finished' : (i + 1) + ' / ' + deck.length;
-  $('tag').textContent = done ? mode + ' results' : question.category + ' · ' + question.level;
+  $('tag').textContent = done ? 'daily results' : question.category + ' · ' + question.level;
   $('next').hidden = true;
   $('marks').replaceChildren();
 
   if (done) {
-    if (mode === 'daily') {
-      showScoreMarks(deck, state.picks);
-      recordDailyScore();
-    }
+    showScoreMarks(deck, state.picks);
+    recordDailyScore();
     const { total } = scoreRound(deck, state.picks, state.seconds);
-    $('title').textContent = mode === 'daily' ? total + ' / ' + maxDailyScore : total + ' pts';
-    $('feedback').textContent = mode === 'daily'
-      ? 'Daily challenge complete. A new five arrive tomorrow.'
-      : 'You played every comparison.';
-    $('next').textContent = mode === 'daily' ? 'Open practice' : 'Play again';
-    $('next').hidden = false;
+    $('title').textContent = total + ' / ' + maxDailyScore;
+    $('feedback').textContent = 'Thanks for playing! Come back tomorrow for a new Daily Five.';
     return;
   }
 
@@ -135,21 +139,17 @@ function render() {
   }
 }
 
-function start(m){
-  if (m === 'practice' && (day !== today() || (mode === 'daily' && state.index !== deck.length))) {
-    start('daily');
-    return;
+function startDaily() {
+  day = today();
+  key = 'oddz-v1-daily' + day;
+  state = memory[key];
+  if (!state) {
+    try { state = JSON.parse(localStorage.getItem(key)); } catch {}
   }
-  mode=m;day=today();key='oddz-v1-'+m+(m==='daily'?day:'');state=memory[key];if(!state){try{state=JSON.parse(localStorage.getItem(key))}catch{}}
-if(!state||typeof state.seed!=='string'||!Array.isArray(state.picks))state={seed:m==='daily'?day:String(Math.random()),picks:[],index:0,bankSize:bank.length};
-if (m === 'practice') {
-  // Keep legacy practice picks attached to their original questions.
-  deck = state.bankSize === bank.length
-    ? shuffled(bank, state.seed)
-    : [...shuffled(bank.slice(0, 100), state.seed), ...shuffled(bank.slice(100), state.seed)];
-} else {
+  if (!state || typeof state.seed !== 'string' || !Array.isArray(state.picks)) {
+    state = { seed: day, picks: [], index: 0 };
+  }
   deck = dailyDeck(state.seed);
-}
 if(!Number.isInteger(state.index)||state.index<0||state.index>deck.length||state.picks.some(p=>p!==0&&p!==1&&p!==null)||state.picks.length<state.index||state.picks.length>Math.min(deck.length,state.index+1)){state.index=0;state.picks=[];delete state.deadline;delete state.timeLeft}
 state.seconds = state.picks.map((_, index) => {
   const seconds = state.seconds?.[index];
@@ -158,52 +158,33 @@ state.seconds = state.picks.map((_, index) => {
 save();render()}
 function refreshDaily() {
   if (day === today()) return false;
-  start('daily');
+  startDaily();
   if (!$('round').hidden) $('title').focus();
   return true;
 }
 
-function restartPractice() {
-  if (refreshDaily() || mode !== 'practice') return;
-  state = { seed: String(Math.random()), picks: [], index: 0, bankSize: bank.length };
-  save();
-  start('practice');
-  $('title').focus();
-}
-
 $('next').onclick = () => {
-  if (refreshDaily()) return;
-  if (state.index === deck.length) {
-    if (mode === 'practice') {
-      restartPractice();
-      return;
-    }
-    start('practice');
-  } else if (state.picks.length > state.index) {
-    state.index++;
-    delete state.timeLeft;
-    save();
-    render();
-  }
+  if (refreshDaily() || state.index >= deck.length || state.picks.length <= state.index) return;
+  state.index++;
+  delete state.timeLeft;
+  save();
+  render();
   $('title').focus();
 };
 
 $('daily').onclick = () => {
-  start('daily');
+  startDaily();
   $('title').focus();
 };
 $('resetDaily').onclick = () => {
-  if (!localTesting || mode !== 'daily' || !confirm('Reset today\'s Daily Five and return to question 1?')) return;
+  if (!localTesting || !confirm('Reset today\'s Daily Five and return to question 1?')) return;
   const dailyKey = 'oddz-v1-daily' + today();
   delete memory[dailyKey];
   try { localStorage.removeItem(dailyKey); } catch { /* The current session can still reset. */ }
-  start('daily');
+  startDaily();
   $('title').focus();
 };
-$('restartPractice').onclick = () => {
-  if (confirm('Restart practice and clear your practice progress?')) restartPractice();
-};
-start('daily');
+startDaily();
 window.addEventListener('focus', refreshDaily);
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) cancelAnimationFrame(timerFrame);
@@ -224,16 +205,22 @@ function revealRound() {
   $('title').focus({ preventScroll: true });
 }
 
+$('playerName').addEventListener('input', () => {
+  $('playerName').removeAttribute('aria-invalid');
+  $('nameError').textContent = '';
+});
 $('playerForm').onsubmit = event => {
   event.preventDefault();
   const name = $('playerName').value.trim();
   if (!name) {
+    $('playerName').setAttribute('aria-invalid', 'true');
     $('nameError').textContent = 'Enter a display name to continue.';
+    $('playerName').focus();
     return;
   }
   OddzLeaderboard.register(name);
   $('playerDialog').close();
-  start('daily');
+  startDaily();
   revealRound();
 };
 $('playerDialog').addEventListener('cancel', event => {

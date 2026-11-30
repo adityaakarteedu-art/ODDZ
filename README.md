@@ -8,7 +8,7 @@ ODDZ is a daily comparison game. Each question gives you two choices and 15 seco
 2. Click **Download raw file** above the file contents. Save it with the `.html` extension.
 3. Double-click the downloaded file to open it in a modern browser. Select **Play today’s challenge**.
 
-The file is **477,180 bytes** (under 1 MB). It includes Daily Five, all 200 Practice comparisons, fonts, artwork, sound effects, and a browser-local leaderboard. It runs without an internet connection, a server, or any other files. Reopen the same file in the same browser profile to resume your progress.
+The file is **480,716 bytes** (under 1 MB). It includes Daily Five, a question bank of 200 comparisons, fonts, artwork, sound effects, and a browser-local leaderboard. It runs without an internet connection, a server, or any other files. Reopen the same file in the same browser profile to resume your progress.
 
 ## Run with a shared leaderboard
 
@@ -41,7 +41,8 @@ node server.cjs
 1. **Daily Five.** Play five comparisons selected for your computer’s local calendar date. Players on the same calendar date get the same questions. A new round becomes available at local midnight.
 2. **Choose A or B.** Click or tap the option with the higher number. On a keyboard, use `Tab` to focus a choice and `Enter` or `Space` to select it. The current question’s timer keeps running if you switch tabs or close the page.
 3. **See the answer.** Review the revealed values, points earned, and running total. Select **Next comparison** to continue or **See results** after the last answer.
-4. **Open Practice.** Finish Daily Five to unlock a shuffled deck of all 200 comparisons. The bank covers unusual facts, food and crops, space, and food systems and aquatic life. Practice progress is saved and can be restarted from the game.
+
+The question bank covers unusual facts, food and crops, space, and food systems and aquatic life.
 
 ### Scoring
 
@@ -52,11 +53,11 @@ node server.cjs
 | Streak bonus | 0, 10, 20, 30, then 40 for each consecutive correct answer |
 | Incorrect answer or timeout | 0 and the streak resets |
 
-Daily Five tops out at **1,000 points**. Practice uses the same scoring across its full deck.
+Daily Five tops out at **1,000 points**.
 
 ### Progress and leaderboard
 
-The browser saves your display name, Daily Five and Practice progress, and best daily score. Reopen the game in the same browser profile and at the same address to resume.
+The browser saves your display name, Daily Five progress, and best daily score. Reopen the game in the same browser profile and at the same address to resume.
 
 When you run `server.cjs`, the homepage leaderboard ranks the best Daily Five score submitted by each browser profile to that server. Ties favor the score earned first. The server saves entries to `.oddz-leaderboard.json` in the folder where you launched it unless you set `ODDZ_LEADERBOARD_FILE` to another path.
 
@@ -76,7 +77,7 @@ From the root of a complete checkout, run `node scripts/build-offline.cjs`. The 
 | --- | --- |
 | [`ODDZ-Offline.html`](ODDZ-Offline.html) | Standalone offline game |
 | [`index.html`](index.html) | Homepage, rules, and leaderboard |
-| [`ODDZ-Playable.html`](ODDZ-Playable.html) | Daily Five and Practice screens, timer, and saved progress |
+| [`ODDZ-Playable.html`](ODDZ-Playable.html) | Daily Five screens, timer, and saved progress |
 | [`brand/questions.js`](brand/questions.js) | 200 comparisons and daily question selection |
 | [`brand/scoring.js`](brand/scoring.js) and [`brand/leaderboard.js`](brand/leaderboard.js) | Points calculation and browser-side leaderboard handling |
 | [`server.cjs`](server.cjs) | Dependency-free Node.js server and leaderboard API |

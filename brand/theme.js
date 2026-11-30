@@ -7,13 +7,13 @@
   const apply = midnight => {
     if (midnight) root.dataset.theme = 'midnight';
     else delete root.dataset.theme;
-    document.querySelectorAll('.theme-toggle').forEach(button => button.setAttribute('aria-pressed', String(midnight)));
+    document.querySelectorAll('.theme-toggle').forEach(button => button.textContent = midnight ? 'Ivory' : 'Midnight');
     document.dispatchEvent(new Event('oddz-themechange'));
   };
   apply(readTheme());
   document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('.theme-toggle').forEach(button => {
-      button.setAttribute('aria-pressed', String(root.dataset.theme === 'midnight'));
+      button.textContent = root.dataset.theme === 'midnight' ? 'Ivory' : 'Midnight';
       button.addEventListener('click', () => {
         const midnight = root.dataset.theme !== 'midnight';
         try { localStorage.setItem(key, midnight ? 'midnight' : 'ivory'); } catch {}
